@@ -1,5 +1,9 @@
 # Changelog
 
+## Candidate — SHIS-T02 critical requirement review (2026-12-26)
+
+- [Review of all 14 candidates](standard/SHIS-T02-REVIEW.md) with revised wording proposals, subchecks (positive and negative oracles), provisional profile matrix, six paper dry runs, eight cross-cutting tensions, gaps and boundaries with existing Approved desktop rules, RDS, SES and UI Toolkit. Initial register including I/E rows and all existing identifiers retained; I/R/V/G proposed only. Documentary review completed; owner decision, validation, G10-04 and other unresolved release gates open. No product change, new obligation, normative decision or 1.0.
+
 ## Integration — SHIS identity and first product-transfer evidence (2026-12-26)
 
 - [Merge and naming review](decisions/SHIS-MERGE-REVIEW-2026-12-26.md): PR #21 merged first, then PR #20; exact merge trees matched the rehearsals; 124/124 named non-browser checks passed on each reviewed tree. No paths deleted; original 74 tasks and Foundation 0.1 preserved. Negative PIMS evidence integrated without product release/remediation or normative adoption. Retain SHIS as the recommended name under D-33; G10-04 remains open. Browser/native re-execution and hosted SHIS CI not available in this review.

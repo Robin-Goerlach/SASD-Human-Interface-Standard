@@ -113,3 +113,5 @@ Vorgeschlagene Arbeitsentscheidung D-29 (RM-07). Das [technische Ergebnis](../gu
 
 
 **Kritische Transferfolgeprüfung (26.12.2026, vorgeschlagen):** [Zweitprüfung vor der PIMS-Überarbeitung](PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.de.md) dokumentiert konzeptionelle Spannungen, Evidenzkorrekturen und Verhältnismäßigkeitsalternativen. Keine Änderung D-01–D-32, Foundation 0.1, ursprünglicher Aufgaben, Produktrelease oder Freigabestatus. Eigentümerentscheidung offen.
+
+**SHIS-T02-Prüfvorschlag (26.12.2026, D-33-Nachtrag):** [Kritische Einzelprüfung](../standard/SHIS-T02-REVIEW.de.md) aller 14 Anforderungskandidaten mit Wortlautvorschlägen, Anwendbarkeit, Testorakeln, Konflikten, Nachbarstandards und Verhältnismäßigkeit. Empfehlung: bestehende Kennungen erhalten und Interaktionsinvarianten, Gestaltungsempfehlung, Aussage- und Forschungs-Governance trennen. Keine neue D-34, Freigabe, normative Übernahme, Produktänderung oder Gate-Schließung; Inhaberentscheidung offen.

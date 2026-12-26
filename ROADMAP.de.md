@@ -471,7 +471,7 @@ Separater Arbeitsstrang, kein RM-19 und keine neue Zuordnung der 74 Originalaufg
 | Schritt | Ergebnis / Abnahmekriterium | Status |
 |---|---|---|
 | SHIS-T01 | Identität, [Standardrahmen](STANDARD.de.md), Verweisinventar und Historie zweisprachig erhalten; Revisions- und Diff-Prüfung | Dokumentation integriert (PR #21; geprüft) |
-| SHIS-T02 | [Anforderungskandidaten](standard/REQUIREMENTS.de.md) auf Anwendbarkeit, Prüfbarkeit, Widersprüche, Aufwand und Evidenz prüfen; keine verbindlichen Regeln vor Inhaberentscheidung | Entwurf |
+| SHIS-T02 | [Kritische Prüfung aller 14 Kandidaten](standard/SHIS-T02-REVIEW.de.md): Anwendbarkeit, Prüfbarkeit, Widersprüche, Aufwand, Evidenz, Nachbarstandards und überarbeiteter Wortlaut; Erstregister erhalten | Dokumentationsprüfung abgeschlossen; Entscheidung und Validierung offen |
 | SHIS-T03 | [PIMS-Transferevidenz #20](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/20) und kritische Zweitprüfung integriert; begrenzte Produktkorrektur und tatsächlichen Produkt-/Tastatur-/Hilfsmittelnachweis sowie Wiederherstellungsprüfung getrennt entscheiden; G10-04 offen | Evidenz integriert; Folgearbeit offen |
 | SHIS-T04 | Profile nach Bedarf (Desktop/Web zuerst, CLI/TUI als nächste Transferkandidaten; Touch, Sprache, KI separat), Zuständigkeiten, Ausnahme- und Übergangsregeln; ausdrückliche Freigabe und erst dann Integration in Development Standard/Quality Gates | Offen |
 

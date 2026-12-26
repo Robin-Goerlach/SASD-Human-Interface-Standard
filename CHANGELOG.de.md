@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## Kandidat — SHIS-T02 kritische Anforderungsprüfung (26.12.2026)
+
+- [Prüfung aller 14 Kandidaten](standard/SHIS-T02-REVIEW.de.md) mit überarbeiteten Wortlautvorschlägen, Teilprüfungen (positive und negative Orakel), vorläufiger Profilmatrix, sechs gedanklichen Probeläufen, acht Querschnittsspannungen, Lücken und Abgrenzung zu bestehenden Approved-Desktop-Vorgaben, RDS, SES und UI Toolkit. Erstregister samt I/E-Zeilen und allen vorhandenen Kennungen erhalten; I/R/V/G nur Vorschlag. Dokumentationsprüfung abgeschlossen; Inhaberentscheidung, Validierung, G10-04 und übrige ungelöste Freigabegates offen. Keine Produktänderung, neue Pflicht, normativer Beschluss oder 1.0.
+
 ## Integration — SHIS-Identität und erste Produkttransferevidenz (26.12.2026)
 
 - [Merge- und Namensprüfung](decisions/SHIS-MERGE-REVIEW-2026-12-26.de.md): PR #21 zuerst, danach PR #20 gemergt; tatsächliche Merge-Bäume entsprechen den Proben exakt; je 124/124 benannte Nicht-Browser-Prüfungen bestanden. Keine Pfade gelöscht; ursprüngliche 74 Aufgaben und Foundation 0.1 erhalten. Negative PIMS-Evidenz ohne Produktfreigabe/-korrektur oder normative Übernahme integriert. SHIS unter D-33 als Name weiterhin empfohlen; G10-04 offen. Erneute Browser-/native Ausführung und gehostete SHIS-CI in dieser Prüfung nicht verfügbar.

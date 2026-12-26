@@ -4,6 +4,8 @@
 
 **Registerentwurf, 26.12.2026. Jeder Eintrag ist CANDIDATE, keiner APPROVED.** Dies sind aus bestehender informativer Foundation und Leitlinien abgeleitete überprüfbare beobachtbare Ergebnisse, kein Ersatz hierfür und keine Produktkonformitätserklärung. Bestehende Grundsatz-, Muster-, TR-, G10-, RM-, H-C- und Backlog-Kennungen bleiben unverändert. Neue SHIS-R-Kennungen bezeichnen Kandidaten, keine umnummerierten Alteinträge.
 
+**SHIS-T02 (26.12.2026):** [Kritische Einzelprüfung aller 14 Kandidaten](SHIS-T02-REVIEW.de.md) mit vorgeschlagenem Wortlaut, Teilprüfungen, Anwendbarkeit, Konflikten, Nachbarstandards und Aufwand. Der ursprüngliche Wortlaut und I/E-Klassifikation unten bleiben als Erstregister erhalten; die vorgeschlagene I/R/V/G-Einordnung ist nicht übernommen. Keine Anforderung APPROVED; Inhaberentscheidung und Validierung offen.
+
 ## Register
 
 „I“ bezeichnet eine Engineering-/Zugänglichkeitsinvariante im genannten Szenario, „E“ eine Empfehlung mit vergleichender oder empirischer Aussage. Beide sind Kandidaten. Für jedes einschlägige Szenario die konkrete Abnahmebeobachtung separat bewerten; kein Muster verlangen, wenn die Funktion fehlt. Unten steht die vorgeschlagene Prüfung, kein bestandenes Ergebnis.

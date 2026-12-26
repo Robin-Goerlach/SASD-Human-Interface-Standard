@@ -44,6 +44,8 @@ Keine allgemeine Umbaupflicht und kein verbindlicher neuer Standard. Erkannte Sc
 
 **Integrationsnachtrag (26.12.2026):** [PR #21](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/21) und anschließend [PR #20](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/20) mit vollständiger Historie gemergt. Die [zweisprachige Mergeprüfung und Namensbewertung](decisions/SHIS-MERGE-REVIEW-2026-12-26.de.md) bestätigt den Bestandserhalt und die Integration der begrenzten [PIMS-Transferevidenz](research/PIMS-PRODUCT-TRANSFER-2026-12-26.de.md) und [kritischen Zweitprüfung](decisions/PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.de.md). Die vorstehenden datierten Meilensteinstände bleiben historische Angaben. Produktkorrekturen, manuelle/Hilfsmittelnachweise, G10-04, normative Übernahme und Release bleiben offen.
 
+**SHIS-T02-Prüfkandidat (26.12.2026):** Die [kritische Prüfung aller 14 Anforderungskandidaten](standard/SHIS-T02-REVIEW.de.md) dokumentiert Vorschläge für Wortlaut, getrennte Teilprüfungen, Anwendbarkeit, Konflikte, Verhältnismäßigkeit und Nachbarstandards. Alle 14 bleiben CANDIDATE; Inhaberentscheidung, Validierung und Übernahme offen. Keine neue Produktpflicht.
+
 ## Dokumentation und Forschung
 
 Jedes aktive Dokument liegt vollständig auf Englisch und Deutsch vor. Beide Fassungen werden mit denselben Kennungen und Statusinformationen gepflegt.

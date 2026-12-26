@@ -113,3 +113,5 @@ Proposed working decision D-29 (RM-07). The [technical outcome](../guidelines/WO
 
 
 **Critical transfer follow-up (2026-12-26, proposed):** [second review before PIMS remediation](PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.md) records conceptual tensions, evidence corrections and proportionality alternatives. No change to D-01–D-32, Foundation 0.1, original tasks, product release or approval status. Owner decision pending.
+
+**SHIS-T02 review proposal (2026-12-26, D-33 addendum):** [Critical individual review](../standard/SHIS-T02-REVIEW.md) of all 14 candidates with proposed wording, applicability, test oracles, conflicts, neighboring standards and proportionality. Recommend keeping IDs and separating interaction invariants, design recommendation, claim and research governance. No new D-34, approval, normative adoption, product change or gate closure; owner decision open.
