@@ -471,7 +471,7 @@ Separate workstream, not RM-19 and not a reassignment of the 74 original tasks:
 | Step | Deliverable / acceptance criterion | Status |
 |---|---|---|
 | SHIS-T01 | Preserve identity, [standard framework](STANDARD.md), reference inventory and history bilingually; revision and diff verification | Documentation integrated (PR #21; verified) |
-| SHIS-T02 | Review [candidate requirements](standard/REQUIREMENTS.md) for applicability, testability, contradictions, effort and evidence; no binding rules before owner decision | Draft |
+| SHIS-T02 | [Critical review of all 14 candidates](standard/SHIS-T02-REVIEW.md): applicability, testability, contradictions, effort, evidence, neighboring standards and revised wording; initial register retained | Documentary review completed; decision and validation open |
 | SHIS-T03 | [PIMS transfer evidence #20](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/20) and critical review integrated; decide bounded product correction and actual product/keyboard/assistive evidence and recovery check separately; G10-04 remains open | Evidence integrated; follow-up open |
 | SHIS-T04 | Profiles as needed (desktop/web first, CLI/TUI next transfer candidates; touch, speech and AI separately), ownership, exception and transition rules; explicit approval and only then Development Standard/Quality Gates integration | Open |
 

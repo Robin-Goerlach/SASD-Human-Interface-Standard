@@ -44,6 +44,8 @@ No blanket redesign obligation or binding new standard. Identified weaknesses ca
 
 **Integration update (2026-12-26):** [PR #21](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/21) and then [PR #20](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/20) merged with full ancestry. The [bilingual merge review and naming assessment](decisions/SHIS-MERGE-REVIEW-2026-12-26.md) confirms preservation and integrates the bounded [PIMS transfer evidence](research/PIMS-PRODUCT-TRANSFER-2026-12-26.md) and [critical second review](decisions/PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.md). The dated milestone statements above remain historical. Product remediation, manual/assistive evidence, G10-04, normative adoption and release remain open.
 
+**SHIS-T02 review candidate (2026-12-26):** The [critical review of all 14 requirement candidates](standard/SHIS-T02-REVIEW.md) documents proposed wording, separate subchecks, applicability, conflicts, proportionality and neighboring standards. All 14 remain CANDIDATE; owner decision, validation and adoption open. No new product obligation.
+
 ## Documentation and research
 
 Every active document has a complete English and German version. Both are maintained with the same IDs and status information.

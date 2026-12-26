@@ -4,6 +4,8 @@
 
 **Draft register, 2026-12-26. Every entry is CANDIDATE, none APPROVED.** These are reviewable observable outcomes derived from the existing informative foundation and guidelines, not a replacement for them or a declaration of product compliance. Existing principle, pattern, TR, G10, RM, H-C and backlog identifiers remain unchanged. The new SHIS-R identifiers identify candidates, not renumbered legacy items.
 
+**SHIS-T02 (2026-12-26):** [Critical review of all 14 candidates](SHIS-T02-REVIEW.md) with proposed wording, subchecks, applicability, conflicts, neighboring standards and effort. The original wording and I/E classification below remain as the initial register; proposed I/R/V/G placement is not adopted. No entry APPROVED; owner decision and validation open.
+
 ## Register
 
 “I” identifies an engineering/access invariant within the stated scenario; “E” identifies a recommendation with a comparative or empirical claim. Both are candidates. For each in-scope scenario, assess the specific acceptance observation separately; do not require a pattern where the function is absent. Evidence below is a proposed test, not a passed result.
