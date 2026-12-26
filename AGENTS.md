@@ -23,4 +23,4 @@ These are repository working instructions for documentation and research assista
 
 ## Iteration and reporting
 
-Select one tractable question; use the review or experiment templates where appropriate; document the result and remaining uncertainties. Next proposal: resolve the open PIMS transfer review and proportionality questions before product remediation; review standard candidates against bounded evidence and profiles. End with completed work, checks and limitations, open decisions and the next individual task. No artificial deadlines or mandatory research infrastructure.
+Select one tractable question; use the review or experiment templates where appropriate; document the result and remaining uncertainties. Next proposal: resolve the integrated PIMS transfer review’s open dispositions and proportionality questions before separately authorized product remediation; review standard candidates against bounded evidence and profiles. End with completed work, checks and limitations, open decisions and the next individual task. No artificial deadlines or mandatory research infrastructure.

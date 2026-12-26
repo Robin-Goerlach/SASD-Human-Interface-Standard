@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## Integration — SHIS-Identität und erste Produkttransferevidenz (26.12.2026)
+
+- [Merge- und Namensprüfung](decisions/SHIS-MERGE-REVIEW-2026-12-26.de.md): PR #21 zuerst, danach PR #20 gemergt; tatsächliche Merge-Bäume entsprechen den Proben exakt; je 124/124 benannte Nicht-Browser-Prüfungen bestanden. Keine Pfade gelöscht; ursprüngliche 74 Aufgaben und Foundation 0.1 erhalten. Negative PIMS-Evidenz ohne Produktfreigabe/-korrektur oder normative Übernahme integriert. SHIS unter D-33 als Name weiterhin empfohlen; G10-04 offen. Erneute Browser-/native Ausführung und gehostete SHIS-CI in dieser Prüfung nicht verfügbar.
+
 ## Kandidat — kritische Transferprüfung vor PIMS-Überarbeitung (26.12.2026)
 
 - [Kritische Zweitprüfung](decisions/PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.de.md): 14 Prüfbefunde und minimale Alternativen, ursprüngliche PIMS-Evidenz präzisiert, fehlerhafte PIMS-Baseline-Links korrigiert und Engineering-Invarianten von ergonomischem Nutzen getrennt. Kein neuer PIMS-Test, Produktcodeänderung, RM, Gate-Abschluss oder normative Entscheidung.

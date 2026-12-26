@@ -1,5 +1,9 @@
 # Changelog
 
+## Integration — SHIS identity and first product-transfer evidence (2026-12-26)
+
+- [Merge and naming review](decisions/SHIS-MERGE-REVIEW-2026-12-26.md): PR #21 merged first, then PR #20; exact merge trees matched the rehearsals; 124/124 named non-browser checks passed on each reviewed tree. No paths deleted; original 74 tasks and Foundation 0.1 preserved. Negative PIMS evidence integrated without product release/remediation or normative adoption. Retain SHIS as the recommended name under D-33; G10-04 remains open. Browser/native re-execution and hosted SHIS CI not available in this review.
+
 ## Candidate — critical transfer review before PIMS remediation (2026-12-26)
 
 - [Critical second review](decisions/PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.md): 14 review concerns and minimal alternatives, qualified initial PIMS evidence, corrected malformed PIMS baseline links and distinguished engineering invariants from ergonomic benefit. No new PIMS test, production code change, RM, gate closure or normative decision.

@@ -42,7 +42,7 @@ Keine allgemeine Umbaupflicht und kein verbindlicher neuer Standard. Erkannte Sc
 
 **Abschlusskandidat zweite Phase:** [RM-18 — Konsolidierung, integrative Qualitätssicherung und Produkttransfer](decisions/RM-18-READINESS.de.md) mit [15-Punkte-Prüfliste](templates/PRODUCT-TRANSFER-CHECKLIST.de.md) für Entwicklung, Merge und Release. 23/23 Prüfscripte bestanden; RM-12-Lücke bei ungewissem Ausgang korrigiert. Technisch/dokumentarisch geprüft und durch PR #19 in main integriert. [Merge- und Branchprüfung](decisions/RM-18-MERGE-REVIEW.de.md); reale Produkt-/Hilfsmittelnachweise, Pflegeverantwortung und Freigabe offen.
 
-**Aktualitätshinweis zum Transfer:** [PR #20](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/20) enthält einen separaten, noch offenen PIMS-Transferentwurf einschließlich kritischer Zweitprüfung. Die vorstehenden datierten Meilensteinstände bleiben historische Angaben; dieser PR ist nicht durch die Namensumstellung freigegeben.
+**Integrationsnachtrag (26.12.2026):** [PR #21](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/21) und anschließend [PR #20](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/20) mit vollständiger Historie gemergt. Die [zweisprachige Mergeprüfung und Namensbewertung](decisions/SHIS-MERGE-REVIEW-2026-12-26.de.md) bestätigt den Bestandserhalt und die Integration der begrenzten [PIMS-Transferevidenz](research/PIMS-PRODUCT-TRANSFER-2026-12-26.de.md) und [kritischen Zweitprüfung](decisions/PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.de.md). Die vorstehenden datierten Meilensteinstände bleiben historische Angaben. Produktkorrekturen, manuelle/Hilfsmittelnachweise, G10-04, normative Übernahme und Release bleiben offen.
 
 ## Dokumentation und Forschung
 

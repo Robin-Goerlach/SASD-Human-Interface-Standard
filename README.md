@@ -42,7 +42,7 @@ No blanket redesign obligation or binding new standard. Identified weaknesses ca
 
 **Second-phase closeout candidate:** [RM-18 — consolidation, integrated quality assurance and product transfer](decisions/RM-18-READINESS.md) with [15-check template](templates/PRODUCT-TRANSFER-CHECKLIST.md) for implementation, merge and release. 23/23 scripts passed; RM-12 uncertainty gap corrected. Technically/documentarily reviewed and integrated into main through PR #19. [Merge and branch audit](decisions/RM-18-MERGE-REVIEW.md); actual product/assistive evidence, maintenance ownership and release pending.
 
-**Transfer currency note:** [PR #20](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/20) contains a separate, still-open PIMS transfer proposal including a critical second review. The dated milestone statements above remain historical; the naming transition does not approve that PR.
+**Integration update (2026-12-26):** [PR #21](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/21) and then [PR #20](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/20) merged with full ancestry. The [bilingual merge review and naming assessment](decisions/SHIS-MERGE-REVIEW-2026-12-26.md) confirms preservation and integrates the bounded [PIMS transfer evidence](research/PIMS-PRODUCT-TRANSFER-2026-12-26.md) and [critical second review](decisions/PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.md). The dated milestone statements above remain historical. Product remediation, manual/assistive evidence, G10-04, normative adoption and release remain open.
 
 ## Documentation and research
 

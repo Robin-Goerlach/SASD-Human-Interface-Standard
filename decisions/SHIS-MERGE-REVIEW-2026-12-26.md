@@ -1,0 +1,46 @@
+# SHIS integration and naming review — 2026-12-26
+
+[Deutsch](SHIS-MERGE-REVIEW-2026-12-26.de.md) · [D-33 transition record](SHIS-TRANSITION-2026-12-26.md) · [Framework](../STANDARD.md)
+
+**Scope:** owner authorized review and, if satisfactory, integration of SHIS PR #21 first and PR #20 second, plus bilingual documentation. The repository name was selected by the owner under D-33. The recommendation below is a reassessment, not another owner decision, new requirement approval, product authorization or release. The original transition record remains a point-in-time record.
+
+## 1. Verified integration and preservation
+
+| Stage | Actual commit (full SHA) | Verified tree (full SHA) | Result |
+|---|---|---|---|
+| Initial `main` | `2852f1b720b31a29c7690a3f5cb6e00cc0a386a7` | See D-33 record | 137 original files |
+| [PR #21](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/21) reviewed head | `4cd3a9ccd42b33acd3151fd03c39b7d803e5f663` | `273fd017c575b93279f90a56935c29585a0104a8` | 144 files, 49 DE/EN pairs |
+| [PR #21 merge](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/commit/b102e58d47cfab9b81716462456a8d146f7f1591) | `b102e58d47cfab9b81716462456a8d146f7f1591` | `273fd017c575b93279f90a56935c29585a0104a8` | Exact candidate tree, both parents retained |
+| [PR #20](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/20) reviewed head | `4860ec4e49ef12655cf781b4c1e2c4020fdc43a6` | `c12d8fcff1466c1622fae89031ae891a7a9055a6` | 141 files on original base; 18 paths changed, 4 new |
+| [PR #20 merge](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/commit/f93cb77aedb5e573407112ec39ab97fbc02c5121) | `f93cb77aedb5e573407112ec39ab97fbc02c5121` | `f5b0c2eb7b4423fa0cc8459f577f8ecf05ba2308` | 148 files, 51 DE/EN pairs; exact combined rehearsal tree |
+
+Both PRs report merged; the second merge has the first merge and unchanged PR #20 head as parents. Expected head SHAs were supplied for both merges, merge commits used instead of squash/rebase. Local snapshots of baseline and candidates verified against remote blob IDs and modes (137/137, 144/144, 141/141 respectively). The combined tree was reproduced by three-way merge and all 148/148 file blobs matched; the actual remote merge tree equalled that prediction. PR #21: 101 original files unchanged, 36 modified, 7 new. PR #20: 14 modified, four new; no path removed in either PR; all original paths retained in the combined tree. No branch or tag deletion or history rewrite was requested or performed. No guarantee about uninspected private forks/local clones.
+
+The 74 original unchecked task lines and RM assignments, Foundation 0.1 with all 13 original principles (original body retained, contextual note added), historical decisions, old pinned revision/path references and archival material are retained. The SHIS framework has seven profiles and 14 requirement candidates, none approved. Existing identifiers and open gates remain intact. Historical entries have not been rewritten to make earlier candidate status appear approved. This follow-up updates live status references only, adds a bilingual review, and does not change any original task or requirement substance.
+
+## 2. Test review and PIMS evidence
+
+- Repeated on PR #21 and the exact combined tree: 24 JavaScript syntax checks, 124/124 named non-browser model/structure checks, no failures or skips; Git whitespace check and paired-file/lineage checks. These are local results, not a new hosted SHIS CI run, independent review, UX validation or accessibility certification. No fresh browser run (Chromium executable absent); earlier hosted/browser evidence stays historical.
+- All 15 product-transfer criteria are recorded; the [critical review](PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.md) refines the initial dispositions and contains 14 concerns. Rechecked actual [PIMS baseline](https://github.com/Robin-Goerlach/SASD-PIMS/tree/9c01dcbf26f3f0b62a6dc3f564c67cb25dcf83ad), [corrected report](https://github.com/Robin-Goerlach/SASD-PIMS/blob/61b221d27eb9c96b5b14300b8a12c4778091dd98/docs/testing/SDP-PRODUCT-TRANSFER-2026-12-26.md) and [diagnostic commit](https://github.com/Robin-Goerlach/SASD-PIMS/commit/10e2cda172fa5632dd597747014289da21b0c8fc) (two test files only). Original Windows [run 51993874192](https://github.com/Robin-Goerlach/SASD-PIMS/actions/runs/51993874192), job 160758124619: Release build succeeded with 0 warnings/errors, 131 tests, 129 passed, 2 failed, 0 skipped; SDK 10.0.300. Raw log confirms PT-03 (late results after reset) and PT-04 (old target command enabled during new selection load). No wrong-record write was demonstrated. PT-02 characterizes indistinguishable infrastructure failure after injected before/after-commit exceptions, not actual production failure frequency or duplicate writes.
+- These adverse findings and incomplete results are valid documentary evidence. Merging them is not approving universal remediation or the affected workflow. PIMS [diagnostic PR #8](https://github.com/Robin-Goerlach/SASD-PIMS/pull/8) was verified open, draft and unmerged; [documentation PR #9](https://github.com/Robin-Goerlach/SASD-PIMS/pull/9) likewise open and unmerged at review. Neither was modified or merged here. No new PIMS run, native keyboard/NVDA, actual scale or recovery rehearsal.
+- SHIS-T01 documentation integrated; SHIS-T03 evidence integrated, decisions and validation open. G10-04 **OPEN**, other unresolved gates unchanged; no 1.0, no RM-19, no normative adoption. Negative evidence, proposed dispositions, validated engineering invariants and empirical usability claims remain distinct.
+
+## 3. Naming assessment: retain SASD Human Interface Standard (SHIS)
+
+The intended scope is interaction between people and software systems, including interaction consequences, accessibility, error handling, orientation, usable CLI/TUI and future touch/speech/AI profiles. Desktop/web are the established focus; other profiles remain candidates, not validated coverage. The name must not imply a hardware/HID specification, general human-factors standard, medical/safety certification or guaranteed external compliance.
+
+| Candidate | Assessment |
+|---|---|
+| SASD Screen Design Philosophy | Valuable name of the historical Foundation 0.1; too screen-focused for the intended broader scope and no clear distinction between guidance and verifiable requirements. |
+| SASD User Interface Standard | Clear, familiar, legitimate alternative; UI also covers CLI/TUI and need not be graphical. Less directly signals the focus on the person, the complete interaction and its outcome. |
+| SASD User Interface Engineering Standard | Strong engineering emphasis but comparatively long; could imply technical UI implementation rules rather than principally observable results and human needs. |
+| SASD Human–Computer Interaction Standard | Academically precise, but longer and potentially encompasses the wider HCI research field rather than the bounded software interface/interaction outcomes. |
+| **SASD Human Interface Standard (SHIS)** | Concise, human-focused, flexible across modalities and appropriate for future versioned requirements. Explain the scope and maturity explicitly; the name is not itself a normative approval. |
+
+Terminology check (public summaries, not full standards or compliance assessment; consulted 2026-12-26): [ISO 9241-110:2020](https://www.iso.org/standard/75258.html) addresses interaction principles independent of particular interaction technology; [ISO 9241-210:2019](https://www.iso.org/standard/9241-210?browse=ics) addresses human-centred design of interactive systems; [ISO 9241-115](https://www.iso.org/standard/80773.html) concerns conceptual design and user-system interaction. Apple's [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) illustrate established usage of “human interface” across platforms. These sources support terminology and domain positioning only, not endorsement, derivation, or SHIS compliance.
+
+Recommendation: keep the full established name and acronym; use full name on first mention because acronyms are not unique. No trademark/legal/confusion clearance performed; no assertion of exclusivity. Suggested descriptive subtitle, not a new formal name: **Requirements and guidance for usable, accessible and reliable human–computer interaction.** Always indicate working draft/INFORMATIVE/CANDIDATE/APPROVED status as appropriate. SHIS is the home of observable human-interface outcomes; Development Standard owns general engineering process/architecture, Quality Gates owns approved evidence/enforcement, UI Toolkit owns implementations, products own concrete domain behavior and release decisions. No duplicate obligations.
+
+## 4. Next bounded step
+
+Decide the minimal PIMS context/command-binding and proportional unknown-outcome recovery proposals with its owner; only then authorize a separate product change and actual Windows keyboard/NVDA/regression verification. In SHIS-T02, review the 14 candidate requirements for applicability, contradictions, testability and burden; do not activate any without explicit decision and evidence. No new milestone to avoid open evidence. No need for another repository rename.
