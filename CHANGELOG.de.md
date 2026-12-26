@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## Integration — SHIS-T02-Merge und Zieltreue (27.12.2026)
+
+- [Mergeprüfung und Zieltreuenachweis](decisions/SHIS-T02-MERGE-REVIEW-2026-12-27.de.md): PR #22 nach erneuter kritischer Prüfung gemergt. Der exakte Baum mit 153 Dateien wurde verifiziert, alle Originalaufgaben und Foundation-Inhalte erhalten und 131/131 benannte lokale Nicht-Browser-Prüfungen bestanden. Das Projekt bleibt an den ursprünglichen Zielen ausgerichtet; alle 14 Kandidaten bleiben nicht normativ. Keine Produktänderung, kein Release und keine Anforderungsfreigabe.
+
 ## Kandidat — SHIS-T02 kritische Anforderungsprüfung (26.12.2026)
 
 - [Prüfung aller 14 Kandidaten](standard/SHIS-T02-REVIEW.de.md) mit überarbeiteten Wortlautvorschlägen, Teilprüfungen (positive und negative Orakel), vorläufiger Profilmatrix, sechs gedanklichen Probeläufen, acht Querschnittsspannungen, Lücken und Abgrenzung zu bestehenden Approved-Desktop-Vorgaben, RDS, SES und UI Toolkit. Erstregister samt I/E-Zeilen und allen vorhandenen Kennungen erhalten; I/R/V/G nur Vorschlag. Dokumentationsprüfung abgeschlossen; Inhaberentscheidung, Validierung, G10-04 und übrige ungelöste Freigabegates offen. Keine Produktänderung, neue Pflicht, normativer Beschluss oder 1.0.

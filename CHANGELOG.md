@@ -1,5 +1,9 @@
 # Changelog
 
+## Integration — SHIS-T02 merge and goal alignment (2026-12-27)
+
+- [Merge review and goal alignment](decisions/SHIS-T02-MERGE-REVIEW-2026-12-27.md): PR #22 merged after a second critical review. The exact 153-file tree was verified, all original tasks and Foundation content were preserved, and 131/131 named local non-browser checks passed. The project remains aligned with its original goals; all 14 candidates remain non-normative. No product change, release or requirement approval.
+
 ## Candidate — SHIS-T02 critical requirement review (2026-12-26)
 
 - [Review of all 14 candidates](standard/SHIS-T02-REVIEW.md) with revised wording proposals, subchecks (positive and negative oracles), provisional profile matrix, six paper dry runs, eight cross-cutting tensions, gaps and boundaries with existing Approved desktop rules, RDS, SES and UI Toolkit. Initial register including I/E rows and all existing identifiers retained; I/R/V/G proposed only. Documentary review completed; owner decision, validation, G10-04 and other unresolved release gates open. No product change, new obligation, normative decision or 1.0.

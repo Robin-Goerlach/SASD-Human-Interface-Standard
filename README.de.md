@@ -46,6 +46,8 @@ Keine allgemeine Umbaupflicht und kein verbindlicher neuer Standard. Erkannte Sc
 
 **SHIS-T02-Prüfkandidat (26.12.2026):** Die [kritische Prüfung aller 14 Anforderungskandidaten](standard/SHIS-T02-REVIEW.de.md) dokumentiert Vorschläge für Wortlaut, getrennte Teilprüfungen, Anwendbarkeit, Konflikte, Verhältnismäßigkeit und Nachbarstandards. Alle 14 bleiben CANDIDATE; Inhaberentscheidung, Validierung und Übernahme offen. Keine neue Produktpflicht.
 
+**SHIS-T02-Integration (27.12.2026):** [PR #22](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/22) ist gemergt. Die [Mergeprüfung und der Zieltreuenachweis](decisions/SHIS-T02-MERGE-REVIEW-2026-12-27.de.md) bestätigen, dass das Projekt auf Kurs bleibt: praktisch, kritisch, zweisprachig und forschungsbasiert, mit dem Ziel, Komplexität beherrschbar zu machen, ohne legitime Leistungsfähigkeit zu reduzieren. Kein Kandidat ist freigegeben; Produkt- oder Releaseentscheidungen folgen nicht automatisch.
+
 ## Dokumentation und Forschung
 
 Jedes aktive Dokument liegt vollständig auf Englisch und Deutsch vor. Beide Fassungen werden mit denselben Kennungen und Statusinformationen gepflegt.
