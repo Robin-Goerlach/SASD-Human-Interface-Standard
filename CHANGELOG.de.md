@@ -1,5 +1,11 @@
 # Änderungsprotokoll
 
+## Kandidat — praktische Validierungsstrategie (27.12.2026)
+
+- [Strategie](research/PRACTICAL-VALIDATION-STRATEGY.de.md): vier vorgeschlagene Evidenzetappen, RM-02 zuerst, begrenzter echter Workbench-Konfliktablauf, optionaler vorhandener Vergleich, Evidenzdisziplin und Stoppbedingungen. Alle OPEN / NOT RUN; keine Produktänderungen, Teilnehmendenrekrutierung, neue Anforderung/Aufgabe/Gate oder Release. PIMS unverändert.
+
+- [Kritischer Quervergleich](decisions/SHIS-PRACTICAL-VALIDATION-REVIEW-2026-12-27.de.md): PR #23 bereits integriert; #26 präzisiert Evidenzebenen, RM-02-Ablenkungsdatensatz, Browser-Verfügbarkeit und Zusatznutzen von SHIS. Keine neuen Anforderungen, Gates oder Produktänderung.
+
 ## Integration — SHIS-T04 (27.12.2026)
 
 - [Merge- und Branchprüfung](decisions/SHIS-T04-MERGE-REVIEW-2026-12-27.de.md): #25 mit Historie gemergt; 153/153 browserunabhängige Prüfungen, 28 Syntaxprüfungen, exakter 172-Pfad-Baum. Vier alte Branches sowie T04-Branch löschbar, keine Löschung. Keine Produktautorisierung oder normative Übernahme; PIMS unverändert.

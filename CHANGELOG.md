@@ -1,5 +1,11 @@
 # Changelog
 
+## Candidate — practical validation strategy (2026-12-27)
+
+- [Strategy](research/PRACTICAL-VALIDATION-STRATEGY.md): four proposed evidence slots, RM-02 first, scoped actual Workbench conflict workflow, optional existing comparison, evidence discipline and stop conditions. All OPEN / NOT RUN; no product edits, participant recruitment, new requirement/task/gate or release. PIMS unchanged.
+
+- [Critical cross-check](decisions/SHIS-PRACTICAL-VALIDATION-REVIEW-2026-12-27.md): PR #23 already integrated; #26 refines evidence layers, RM-02 decoy, browser readiness and SHIS incremental value. No new requirements, gates or product change.
+
 ## Integration — SHIS-T04 (2026-12-27)
 
 - [Merge and branch review](decisions/SHIS-T04-MERGE-REVIEW-2026-12-27.md): #25 merged with ancestry; 153/153 non-browser checks, 28 syntax checks, exact 172-path tree. Four old branches and T04 branch eligible, no deletion. No product authorization or normative adoption; PIMS unchanged.

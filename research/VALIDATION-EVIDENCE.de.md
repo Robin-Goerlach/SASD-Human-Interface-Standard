@@ -37,3 +37,5 @@ Mit installiertem Playwright und Chromium lässt sich der Ablauf über `node exa
 ## Tatsächliche Produktfolgeprüfung — 26.12.2026 (Kandidat)
 
 [Erste PIMS-Transferprüfung](PIMS-PRODUCT-TRANSFER-2026-12-26.de.md): SDP-PAT-01/04 und RM-12/13 besitzen nun begrenzte tatsächliche technische Produktevidenz, einschließlich zweier reproduzierbarer negativer nativer Steuerelementbefunde und Charakterisierung eines mehrdeutigen Schreibausgangs. H-C03/05/06/08 bleiben Hypothesen; kein U, keine manuelle native/Assistenzprüfung oder Nachweis geringeren Aufwands. Positive Domänensicherungen und negative Befunde erhalten; keine Eigentümerfreigabe oder Gate-Schließung.
+
+**Planverweis 27.12.2026:** [Praktische Validierungsstrategie](PRACTICAL-VALIDATION-STRATEGY.de.md). PV-01–PV-04 OPEN / NOT RUN; vorhandene Befunde, fehlgeschlagene Browserstarts und offene tatsächliche/Hilfsmittel-/Nutzerevidenz unverändert. Keine Gate-Schließung, keine PIMS- oder Workbench-Ausführung.

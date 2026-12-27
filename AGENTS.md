@@ -23,8 +23,10 @@ These are repository working instructions for documentation and research assista
 
 ## Iteration and reporting
 
-Select one tractable question; use the review or experiment templates where appropriate; document the result and remaining uncertainties. Next proposal: resolve the integrated PIMS transfer review’s open dispositions and proportionality questions before separately authorized product remediation; review standard candidates against bounded evidence and profiles. End with completed work, checks and limitations, open decisions and the next individual task. No artificial deadlines or mandatory research infrastructure.
+Select one tractable question; use the review or experiment templates where appropriate; document the result and remaining uncertainties. Current next proposed evidence task: PV-01 per the validation strategy after separate authorization and environment verification. Resolve open PIMS dispositions before any later separately authorized product remediation; review standard candidates against bounded evidence and profiles. End with completed work, checks and limitations, open decisions and the next individual task. No artificial deadlines or mandatory research infrastructure.
 
 **T03 status (2026-12-27):** [proposed disposition and checklist refinement](decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.md) completed as documentary candidate; do not infer product authorization or G10-04 closure. The next product action requires explicit owner scope; T04 profile, ownership and SQG coordination is separate and does not change PIMS.
 
 **T04 status (2026-12-27):** [Profiles](standard/PROFILES.md), [governance](standard/GOVERNANCE.md) and [review](decisions/SHIS-T04-REVIEW-2026-12-27.md) as documentary candidate. No profile, product, exception or normative approval; actual validation and owner decisions outstanding. No duplicate gate/mandatory form structure, no PIMS/neighbor change. Scope and authorize the next concrete evidence task separately.
+
+**Practical validation proposal (2026-12-27):** [Strategy](research/PRACTICAL-VALIDATION-STRATEGY.md) proposes four bounded slots; authorize PV-01 separately first, not the entire sequence. Use Workbench only in a separately authorized isolated test environment; no product modifications, participant research or PIMS change. Evidence and release decisions remain open.

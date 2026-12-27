@@ -37,3 +37,5 @@ With Playwright and Chromium installed, run `node examples/rm-06/check-validatio
 ## Actual product follow-up — 2026-12-26 (candidate)
 
 [First PIMS transfer review](PIMS-PRODUCT-TRANSFER-2026-12-26.md): SDP-PAT-01/04 and RM-12/13 now have bounded actual product technical evidence, including two reproducible negative native control results and an ambiguous write-outcome characterization. H-C03/05/06/08 remain hypotheses; no U, manual native/assistive test or proof of lower effort. Retain both positive domain safeguards and negative findings; no owner approval or gate closure.
+
+**2026-12-27 plan reference:** [Practical validation strategy](PRACTICAL-VALIDATION-STRATEGY.md). PV-01–PV-04 OPEN / NOT RUN; existing results, failed launchers and pending actual/assistive/user evidence unchanged. No gate closure, no PIMS or Workbench execution.
