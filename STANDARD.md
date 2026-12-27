@@ -12,9 +12,9 @@ Make necessary functional and informational complexity manageable without sacrif
 |---|---|---|
 | Philosophy | Why; [13 SDP principles](PHILOSOPHY.md), evidence and tensions | Foundation 0.1 informative |
 | Standard | What observable outcomes are intended; scope, requirements, applicability, verification, exceptions | [Initial candidates](standard/REQUIREMENTS.md), not binding |
-| Profiles | Which outcomes and tests apply to a particular interaction modality and context | Desktop/web first; additional profiles pending |
+| Profiles | Which outcomes and tests apply to a particular interaction modality and context | [Desktop/Web candidates, CLI/TUI transfer and exploratory profiles](standard/PROFILES.md); none approved |
 | Engineering and research | How a product can achieve outcomes; alternatives, patterns, architecture, synthetic tests and studies | Existing [guidelines](guidelines/SCREEN-DESIGN.md), [patterns](guidelines/DESIGN-PATTERNS.md), [architecture](architecture/PRESENTATION-ARCHITECTURE.md), [research](research/RESEARCH-AGENDA.md) |
-| Governance | Who accepts a revision, decides exceptions and integrates requirements into development | Proposed below, no new enforcement |
+| Governance | Who accepts a revision, decides exceptions and integrates requirements into development | [T04 governance proposal](standard/GOVERNANCE.md), no new enforcement |
 
 ### Intended profiles
 
@@ -56,8 +56,9 @@ The SHIS maintainer prepares bilingual revisions, trace links, rationale and cha
 | SASD workstream | Owns | Handoff |
 |---|---|---|
 | SHIS | Interaction outcomes, principles, profile scope, evidence, candidate rules and revision history | Versioned IDs and verifiable criteria |
-| [SASD Development Standard](https://github.com/Robin-Goerlach/SASD-Development-Standard) / RDS | Development process, architecture/testing discipline, existing approved requirements | Informative references now; explicit adoption decision later |
-| [SASD Quality Gates](https://github.com/Robin-Goerlach/SASD-Quality-Gates) | Enforcement process, entry/merge/release evidence and exception policy if adopted | Consume approved scoped SHIS criteria later; avoid duplicate gates; no current approval implied |
+| [SASD Development Standard (SDS)](https://github.com/Robin-Goerlach/SASD-Development-Standard) | Development process, architecture/testing discipline, existing approved requirements | Informative references now; explicit adoption decision later |
+| [SASD Rapid Development Standard (RDS)](https://github.com/Robin-Goerlach/SASD-Rapid-Development-Standard-RDS-) | Compact development and delivery process; candidate baseline, explicit R0/R1 pilot adoption | Preserve existing delivery and verification evidence; SHIS depth is not an RDS profile |
+| [SASD Quality Gates](https://github.com/Robin-Goerlach/SASD-Quality-Gates) | Proposed shared decision record before implementation/merge/release; evidence and exception references, no current enforcement | Consume approved scoped SHIS criteria later; avoid duplicate gates; no current approval implied |
 | [SASD UI Toolkit](https://github.com/Robin-Goerlach/SASD-UI-Toolkit) | Reusable implementation and platform contracts where genuine shared need exists | Examples/reference implementations; no mandatory toolkit dependency |
 | [SASD PIMS](https://github.com/Robin-Goerlach/SASD-PIMS) / other products | Domain scope, authorization, data integrity, concrete workflow, platform tests and release | Consumed SHIS revision, actual evidence, decision and follow-up |
 | SASD Ethics Standard | Ethics governance when integrated | Preserve separate study approvals; no automatic sensor/participant permission |
@@ -68,4 +69,6 @@ The [roadmap](ROADMAP.md) preserves RM-01–RM-18 and the [74 original open task
 
 The [SHIS-T02 review](standard/SHIS-T02-REVIEW.md) provides the critical individual assessment of all 14 candidates and proposed I/R/V/G placement. The I/E initial register is retained; no normative force changed. Resolve open decisions and profile/product evidence before requirement approval.
 
-The [SHIS-T03 priority and conflict proposal](standard/PRIORITY-AND-TRADEOFFS.md), [critical refinement rationale](decisions/SHIS-TRANSFER-REFINEMENT-2026-12-27.md) and [bounded PIMS disposition](decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.md) clarify priority, the product review and proportional split of the [transfer checklist](templates/PRODUCT-TRANSFER-CHECKLIST.md). They prepare but do not authorize product correction. PIMS unchanged, actual corrected/native evidence and G10-04 open; T04/SQG integration remains separate.
+The [SHIS-T03 priority and conflict proposal](standard/PRIORITY-AND-TRADEOFFS.md), [critical refinement rationale](decisions/SHIS-TRANSFER-REFINEMENT-2026-12-27.md) and [bounded PIMS disposition](decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.md) clarify priority, the product review and proportional split of the [transfer checklist](templates/PRODUCT-TRANSFER-CHECKLIST.md). They prepare but do not authorize product correction. PIMS unchanged, actual corrected/native evidence and G10-04 open; T04 profile/governance work and later SQG integration remain separate from this.
+
+**SHIS-T04 documentary candidate (2026-12-27):** [Interaction profiles](standard/PROFILES.md) elaborate all 14 candidates for Desktop/Web, bound CLI/TUI transfer probes and keep touch, speech and AI exploratory. [Governance](standard/GOVERNANCE.md) separates roles, exceptions, transition, approval and adoption, and SHIS depth from SQG timing. The [critical review](decisions/SHIS-T04-REVIEW-2026-12-27.md) records ten tensions, twelve paper cases and pinned neighboring sources. No normative adoption, product change, gate closure or release; PIMS unchanged, owner decisions and actual validation open.

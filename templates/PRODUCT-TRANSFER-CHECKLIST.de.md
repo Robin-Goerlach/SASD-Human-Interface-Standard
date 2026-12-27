@@ -164,3 +164,5 @@ Begrenzter lokaler Editor (B); Restore mit möglichem Verlust zwischenzeitlicher
 Weiter: [Produkttransfer](../guidelines/PRODUCT-TRANSFER.de.md). Historische Befunde, einschließlich [kritischer Zweitprüfung](../decisions/PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.de.md), nicht umetikettieren; neue Protokolle mit Revision ergänzen.
 
 **SHIS-T03-PIMS-Anwendung (2026-12-27):** [Begrenzte Befundbehandlung und Transferprüfung](../decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.de.md). Keine Produktautorisierung oder normative Übernahme.
+
+**SHIS-T04-Auswahlhilfe (27.12.2026):** [Profile](../standard/PROFILES.de.md) konkretisieren die Auswahl von Szenarien und tatsächlichen Zugangspfaden, [Governance](../standard/GOVERNANCE.de.md) die Zuständigkeit und spätere Übergabe. SHIS-Prüftiefe A/B/C ist unabhängig vom vorgeschlagenen SQG-Gatezeitpunkt A/B/C; keine neue Pflichtprüfung, normative Übernahme oder Produktautorisierung. Bestehende TR-01–15 und ihre 45 Teilprüfungen unverändert.
