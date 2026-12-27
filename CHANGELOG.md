@@ -1,5 +1,9 @@
 # Changelog
 
+## Integration — practical validation strategy (2026-12-27)
+
+- PR #26 merged with ancestry; [review and bounded release path](decisions/SHIS-PRACTICAL-VALIDATION-REVIEW-2026-12-27.md): 178/178 blob SHAs, 153/153 non-browser checks, 28/28 syntax checks. PV-01 locally BLOCKED; four to five bounded steps estimated, no gate closure, PIMS/Workbench change or normative approval.
+
 ## Candidate — practical validation strategy (2026-12-27)
 
 - [Strategy](research/PRACTICAL-VALIDATION-STRATEGY.md): four proposed evidence slots, RM-02 first, scoped actual Workbench conflict workflow, optional existing comparison, evidence discipline and stop conditions. All OPEN / NOT RUN; no product edits, participant recruitment, new requirement/task/gate or release. PIMS unchanged.

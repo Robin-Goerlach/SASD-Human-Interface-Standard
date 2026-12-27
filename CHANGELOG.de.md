@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## Integration — praktische Validierungsstrategie (27.12.2026)
+
+- PR #26 mit Historie gemergt; [Prüfung und begrenzter Release-Weg](decisions/SHIS-PRACTICAL-VALIDATION-REVIEW-2026-12-27.de.md): 178/178 Blob-SHAs, 153/153 browserunabhängige Prüfungen, 28/28 Syntaxprüfungen. PV-01 lokal BLOCKED; vier bis fünf begrenzte Restschritte geschätzt, keine Gate-Schließung, keine PIMS-/Workbench-Änderung oder normative Freigabe.
+
 ## Kandidat — praktische Validierungsstrategie (27.12.2026)
 
 - [Strategie](research/PRACTICAL-VALIDATION-STRATEGY.de.md): vier vorgeschlagene Evidenzetappen, RM-02 zuerst, begrenzter echter Workbench-Konfliktablauf, optionaler vorhandener Vergleich, Evidenzdisziplin und Stoppbedingungen. Alle OPEN / NOT RUN; keine Produktänderungen, Teilnehmendenrekrutierung, neue Anforderung/Aufgabe/Gate oder Release. PIMS unverändert.

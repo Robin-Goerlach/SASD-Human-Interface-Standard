@@ -478,3 +478,5 @@ Separate workstream, not RM-19 and not a reassignment of the 74 original tasks:
 T03 requires no product change by virtue of this transition. T04 does not presuppose positive results for every research question; approval limits and negative findings remain visible. No automated schedule.
 
 **Next evidence proposal (2026-12-27):** [Practical validation strategy](research/PRACTICAL-VALIDATION-STRATEGY.md) prioritizes existing RM-02 technical and expert rehearsal, a scoped Workbench actual-product pilot and a separately authorized optional comparison. First PV-01 only if a verified browser environment is available and authorized. Plan only; all slots OPEN / NOT RUN. No SHIS-T05, RM-19, PIMS change, normative adoption or gate closure.
+
+**Integration (2026-12-27):** PR #26 merged; [review and bounded release path](decisions/SHIS-PRACTICAL-VALIDATION-REVIEW-2026-12-27.md). PV-01 locally OPEN/BLOCKED; first verify environment. No new task, SHIS-T05, RM-19, product change or gate closure. Four to five bounded steps estimated to informative 1.0, conditional on actual evidence and owner approval.
