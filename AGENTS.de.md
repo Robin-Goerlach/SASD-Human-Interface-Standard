@@ -24,3 +24,5 @@ Dies sind Arbeitsanweisungen für Dokumentations- und Forschungsassistenz in die
 ## Iteration und Bericht
 
 Eine überschaubare Fragestellung wählen, gegebenenfalls Review- oder Experimentvorlagen nutzen, Ergebnis und verbleibende Unsicherheit dokumentieren. Nächster Vorschlag: offene Maßnahmen- und Verhältnismäßigkeitsfragen der integrierten PIMS-Transferprüfung vor einer separat autorisierten Produktüberarbeitung klären; Standardkandidaten anhand abgegrenzter Evidenz und Profile prüfen. Abschluss mit erledigter Arbeit, Prüfungen und Grenzen, offenen Entscheidungen und der nächsten einzelnen Aufgabe. Keine künstlichen Zeitvorgaben oder Pflicht-Forschungsinfrastruktur.
+
+**T03-Stand (27.12.2026):** [Vorgeschlagene Befundbehandlung und Prüflistenpräzisierung](decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.de.md) als Dokumentationskandidat abgeschlossen; keine Produktautorisierung oder G10-04-Schließung ableiten. Nächste Produktaktion erfordert ausdrücklichen Inhaberumfang; T04-Profil-, Zuständigkeits- und SQG-Abstimmung bleibt separat und verändert PIMS nicht.

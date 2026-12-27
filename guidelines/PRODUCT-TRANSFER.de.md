@@ -46,3 +46,5 @@ Bei einer neuen Beobachtung Muster-ID, Datum, Produktrevision, Aufgabe, Plattfor
 
 
 **Tatsächliche PIMS-Transferprüfung (26.12.2026, Kandidat):** [PIMS-Produkttransfernachweis](../research/PIMS-PRODUCT-TRANSFER-2026-12-26.de.md) ersetzt für den begrenzten Such-/Bearbeitungs-/Archivierungsablauf den früheren Mangel an tatsächlicher Produktevidenz. Native automatisierte Windows-Steuerelemente und echtes SQLite ausgeführt; 129/131 Tests, zwei konkrete fehlgeschlagene Kontextintegritätsassertionen; ungewisser Schreibausgang charakterisiert. Keine manuelle NVDA- oder Nutzerevidenz. Transferempfehlung zurückgestellt; Produktverantwortlicher entscheidet über gezielte Korrekturen.
+
+**SHIS-T03-Folgeprüfung (27.12.2026, Kandidat):** [Vorrang und Konflikte](../standard/PRIORITY-AND-TRADEOFFS.de.md), [begrenzte PIMS-Befundbehandlung](../decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.de.md) und [präzisierte TR-Prüfliste](../templates/PRODUCT-TRANSFER-CHECKLIST.de.md) trennen Evidenz, Vorrang und Prüftiefe. Keine Produktkorrektur autorisiert oder durchgeführt; tatsächliche korrigierte native Evidenz und G10-04 offen.

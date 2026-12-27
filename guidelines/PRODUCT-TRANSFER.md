@@ -46,3 +46,5 @@ For a new observation, record the pattern ID, date, product revision, task, plat
 
 
 **Actual PIMS transfer follow-up (2026-12-26, candidate):** [PIMS product-transfer record](../research/PIMS-PRODUCT-TRANSFER-2026-12-26.md) supersedes the earlier lack of actual product evidence for the bounded search/edit/archive workflow. Native automated Windows controls and real SQLite exercised; 129/131 tests, two specific failed context-integrity assertions; uncertain write outcome characterized. No manual NVDA or user evidence. Transfer recommendation withheld; product owner to decide targeted remediation.
+
+**SHIS-T03 follow-up (2026-12-27, candidate):** [Priority and trade-offs](../standard/PRIORITY-AND-TRADEOFFS.md), [bounded PIMS disposition](../decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.md) and [refined TR checklist](../templates/PRODUCT-TRANSFER-CHECKLIST.md) distinguish evidence, priority and review depth. No product correction authorized or performed; actual corrected native evidence and G10-04 open.

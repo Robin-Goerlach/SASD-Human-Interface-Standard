@@ -4,15 +4,17 @@
 
 **Umfang und Status:** Vorgeschlagenes Arbeitspaket der zweiten Phase, 26.12.2026. Die maßgebliche Roadmap endete bisher bei RM-10. Auf den Auftrag des Inhabers, mit dem nächsten RM fortzufahren, überführt dieser Kandidat die Folgearbeitsprioritäten von RM-10 in ein verhältnismäßiges, wiederverwendbares Reviewverfahren. Er behauptet keine Freigabe von Release 1.0, normativem Standard, neuer Forschungsphase, Produktänderung oder Teilnehmerstudie. Die Kurzvorlage bleibt gültig und freiwillig. Das Paket ist als dokumentarischer Kandidat abgeschlossen, nicht als empirisch validiertes Verfahren.
 
+**Präzisierung 27.12.2026:** Für neue Reviews die [überarbeitete Transfer-Prüfliste](../templates/PRODUCT-TRANSFER-CHECKLIST.de.md) verwenden: Tiefe pro Handlung, nicht allein Speicherung/Datensensibilität; C gezielt nach Folgen/Unsicherheit, Forschung getrennt. Pro Teilkriterium und Prüfebene PASS/FAIL/OPEN (BLOCKED/NOT RUN), begründetes N/A, PARTIAL nur mit benannten Teilstatus; D/T/L/P/U Methode/Untersuchungsgegenstand, N Ergebniskennzeichen. Bestandenes Charakterisierungsexperiment kann fachlichen FAIL belegen. Echte Beendigung und Positivkontrolle bei zeitabhängigen Tests; vorhandene gültige Evidenz wiederverwenden. Frühere Beispiele und Befunde bleiben erhalten. Die nachstehenden Auswahl- und Ergebnisregeln sind entsprechend aktualisiert.
+
 ## RM-11.01 — Angemessene Prüftiefe wählen
 
 Vorhandene Produktreviews/Issues/PRs nutzen statt doppelte Dokumentation zu erzeugen. Eine konkrete Aufgabe und einen Ausgangsstand festhalten. Nur relevante Kriterien wählen; Ausschlüsse begründen.
 
 | Tiefe | Anlass | Mindestens nützliche Evidenz |
 |---|---|---|
-| A — leichtgewichtig | Kleine CLI- oder GUI-Änderung, geringe Auswirkungen, einfach reversibel | Definierte Aufgabe, beobachtetes Ergebnis, bekannte Grenzen und nächste Aktion. Bei reiner CLI nur relevante Grundsätze nutzen; keine visuellen Komponenten verlangen. |
-| B — Arbeitsablauf | Neuer Editor/Navigation/Filter, geänderte Interaktion oder Zustand, wiederkehrendes Nutzerproblem | Repräsentative Aufgabe und Alternativen, korrekter Datensatz/Geltungsbereich, Validierung und Wiederherstellung, Tastatur, tatsächliche Plattform und visuelle Randbedingungen; ggf. echte Hilfsmittel. |
-| C — größere Auswirkungen / Forschung | Irreversible Aktion, sensible Daten, Berechtigungsgrenze, Automation/Adaptivität oder empirische Aussage über Menschen | Produktrisikoprüfung, geeignete Fach- und Barrierefreiheitsbeteiligung, ausdrückliche Freigabe, geeignete Evidenz und Abbruchkriterien. Bei Personenforschung zuerst separates Ethikverfahren anwenden. |
+| A — leichtgewichtig | Geringe Auswirkungen, einfach reversibel, weitgehend bekannter Ablauf (z. B. lesende CLI) | Definierte Aufgabe, beobachtetes Ergebnis, bekannte Grenzen und nächste Aktion. Bei reiner CLI nur relevante Grundsätze nutzen; keine visuellen Komponenten verlangen. |
+| B — Arbeitsablauf | Neuer Editor/Navigation/Filter, geänderte Interaktion oder Zustand, normaler begrenzter Schreibvorgang, wiederkehrendes Nutzerproblem | Repräsentative Aufgabe und Alternativen, korrekter Datensatz/Geltungsbereich, Validierung und Wiederherstellung, Tastatur, tatsächliche Plattform und visuelle Randbedingungen; ggf. echte Hilfsmittel. |
+| C — größere Auswirkungen / Unsicherheit | Tatsächliche Folgen oder Unsicherheit: irreversible Aktion, Datenverlust, Offenlegungs-/Berechtigungsgrenze, Wiederherstellung, folgenreiche unklare Wirkung oder risikoreiche Automation | Produktrisikoprüfung, geeignete Fach- und Barrierefreiheitsbeteiligung, ausdrückliche Freigabe, geeignete Evidenz und Abbruchkriterien. Personenforschung unabhängig von A/B/C separat ethisch freigeben; empirische Aussagen nur mit geeigneter Evidenz. |
 
 Die Tiefe ist eine Empfehlung nach Folgen und Unsicherheit, nicht Projektgröße oder verpflichtendes Quality Gate. Auch kleine Werkzeuge können Tiefe C erfordern. Irrelevante Kriterien mit Begründung als nicht anwendbar, zutreffende aber nicht geprüfte als offen kennzeichnen.
 
@@ -25,7 +27,7 @@ Für den eigentlichen Review die vorhandene Kurzvorlage nutzen. Bei der Übergab
 | Kontext | Produkt, unveränderliche Revision, Plattform/Version, Aufgabe, Eingabemodus, ggf. Darstellungsgröße/Skalierung/Screenreader; Ausgangsstand und Vergleich. |
 | Kriterium | Ggf. stabile Grundsatz-/Muster-/Aufgaben-ID, erwartetes beobachtbares Ergebnis einschließlich Widerlegungskriterium. |
 | Methode | Quellcodeinspektion, statische Prüfung, simulierte Interaktion, tatsächlicher technischer Lauf, manuelle native/Hilfsmittelprüfung oder separat genehmigte Teilnehmerstudie; exakter Befehl oder Schritte. |
-| Ergebnis | Bestanden, nicht bestanden, teilweise, blockiert, nicht durchgeführt oder nicht anwendbar; tatsächlichen Verlauf angeben und reproduzierbare Evidenz einschließlich negativer Ergebnisse beifügen. |
+| Ergebnis | Je anwendbarem Teilkriterium und Prüfebene PASS, FAIL, OPEN (BLOCKED/NOT RUN), begründetes N/A; PARTIAL nur mit benannten Teilstatus. Tatsächlichen Verlauf und reproduzierbare Evidenz einschließlich negativer Ergebnisse angeben. |
 | Grenzen | Nicht durch Methode Nachweisbares; Umgebungsprobleme, Unsicherheit, fehlende Abdeckung, ggf. Stichprobe und Übertragbarkeit. |
 | Umgang | Beibehalten, gezielt verbessern, untersuchen, zurückstellen oder verwerfen; verantwortliches Produktprojekt, nächste Aktion und Abschlussnachweis. |
 

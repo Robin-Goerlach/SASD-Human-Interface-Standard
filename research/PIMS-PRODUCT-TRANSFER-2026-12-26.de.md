@@ -32,3 +32,5 @@ Nächste Einzelaufgabe: Eigentümer autorisiert gezielte PIMS-Korrekturen und Re
 
 
 **Kritische Zweitprüfung:** [Prüfung und Entscheidungsvorschläge](../decisions/PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.de.md) präzisiert die ursprünglichen Schlüsse, korrigiert die tatsächliche PIMS-Revisionsreferenz und verlinkt den korrigierten Produktbericht. Historische Evidenz und ursprüngliche Zahlen erhalten; kein neuer Produkttest oder Korrektur.
+
+**SHIS-T03-Befundbehandlung (27.12.2026, Vorschlag):** [Begrenzte Prüfung und vorgeschlagene Stufen](../decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.de.md) präzisieren Auslegung und Prüfliste; jedes ursprüngliche Evidenzergebnis erhalten. PIMS unverändert; spätere Produktautorisierung und tatsächliche korrigierte/native Evidenz bleiben offen.

@@ -4,15 +4,17 @@
 
 **Scope and status:** Proposed second-phase work package, 2026-12-26. The canonical roadmap previously ended at RM-10. Following the owner's instruction to continue with the next RM, this candidate converts the RM-10 follow-up priorities into a proportionate, reusable review procedure. It does not assert approval of a 1.0 release, normative standard, new research phase, product change or participant study. The short review remains valid and optional. This package is complete as a documentary candidate, not an empirically validated procedure.
 
+**Refinement 2026-12-27:** For new reviews use the [revised transfer checklist](../templates/PRODUCT-TRANSFER-CHECKLIST.md): depth per action, not persistence/sensitivity alone; C selectively by consequence/uncertainty, research separate. Per subcheck and review layer PASS/FAIL/OPEN (BLOCKED/NOT RUN), justified N/A, PARTIAL only with named component statuses; D/T/L/P/U method/subject, N outcome flag. Passing characterization experiment may demonstrate a domain FAIL. Actual completion and positive control for timing-dependent tests; reuse existing valid evidence. Prior examples and findings retained. Selection and outcome rules below are updated accordingly.
+
 ## RM-11.01 — Select the appropriate review depth
 
 Use existing product review/issue/PR records rather than creating duplicate paperwork. Record one concrete task and a baseline. Select only relevant criteria; identify exclusions with a reason.
 
 | Depth | Trigger | Minimum useful evidence |
 |---|---|---|
-| A — lightweight | Small CLI or GUI change, low impact, easily reversible | Defined task, observed result, known limits, next action. For pure CLI only use relevant principles; do not require visual components. |
-| B — workflow | New editor/navigation/filter, changed interaction or state, repeated user problem | Representative task and alternatives, correct record/scope, validation and recovery, keyboard, actual platform and visual constraints; real assistive technology where relevant. |
-| C — higher consequence / research | Irreversible action, sensitive data, permission boundary, automation/adaptation, or empirical claim about people | Product risk review, appropriate domain and accessibility input, explicit authorization, suitable evidence and stop criteria. For people research apply the separate ethics process first. |
+| A — lightweight | Low consequence, easily reversible, largely familiar workflow (e.g. read-only CLI) | Defined task, observed result, known limits, next action. For pure CLI only use relevant principles; do not require visual components. |
+| B — workflow | New editor/navigation/filter, changed interaction or state, ordinary bounded write, repeated user problem | Representative task and alternatives, correct record/scope, validation and recovery, keyboard, actual platform and visual constraints; real assistive technology where relevant. |
+| C — higher consequence / uncertainty | Actual consequence or uncertainty: irreversible action, data loss, disclosure/permission boundary, restore, consequential unknown effect or high-risk automation | Product risk review, appropriate domain and accessibility input, explicit authorization, suitable evidence and stop criteria. People research requires separate ethics approval regardless of A/B/C; empirical claims need suitable evidence. |
 
 Depth is a recommendation based on consequence and uncertainty, not project size or a mandatory quality gate. Small tools can require depth C. If a concern is irrelevant, mark it not applicable with rationale; if applicable but not checked, mark it open.
 
@@ -25,7 +27,7 @@ Use the existing short review for the actual review. When handing off a finding,
 | Context | Product, immutable revision, platform/version, task, input mode, viewport/scaling/reader when relevant; baseline and comparison. |
 | Criterion | Stable principle/pattern/task ID if applicable, expected observable outcome, including what would falsify it. |
 | Method | Source inspection, static check, simulated interaction, actual technical runtime, manual native/assistive test, or separately authorized participant study; exact command or steps. |
-| Outcome | Pass, fail, partial, blocked, not run, or not applicable; say what actually happened and attach reproducible evidence, including negative outcomes. |
+| Outcome | Per applicable subcheck and review layer PASS, FAIL, OPEN (BLOCKED/NOT RUN), justified N/A; PARTIAL only with named component statuses. Record actual outcome and reproducible evidence, including negative outcomes. |
 | Limits | What method cannot establish; environment issues, uncertainty, missing coverage, sample and generalizability if relevant. |
 | Disposition | Retain, targeted improvement, investigate, defer or reject; responsible product project, next action and closure evidence. |
 
