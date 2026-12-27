@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## Integration — SHIS-T04 (27.12.2026)
+
+- [Merge- und Branchprüfung](decisions/SHIS-T04-MERGE-REVIEW-2026-12-27.de.md): #25 mit Historie gemergt; 153/153 browserunabhängige Prüfungen, 28 Syntaxprüfungen, exakter 172-Pfad-Baum. Vier alte Branches sowie T04-Branch löschbar, keine Löschung. Keine Produktautorisierung oder normative Übernahme; PIMS unverändert.
+
 ## Kandidat — SHIS-T04 Profile und Governance (27.12.2026)
 
 - [Profile](standard/PROFILES.de.md), [Governance](standard/GOVERNANCE.de.md) und [kritische Prüfung](decisions/SHIS-T04-REVIEW-2026-12-27.de.md): 14 Kandidaten je Desktop/Web konkretisiert; vier CLI-/TUI-Transferprüfvorhaben, drei explorative Modalitäten, Zuständigkeiten, Ausnahme-/Übergangsverfahren, Sprachvorschlag und ein Nachweis über bestehende Prüfzeitpunkte. Zehn kritische Spannungen, zwölf Papierfälle. SQG-Entwurf und Nachbarquellen lesend abgeglichen. PIMS unverändert; keine D-34, normative Übernahme, Produkt-/Releaseentscheidung oder G10-04-Schließung.

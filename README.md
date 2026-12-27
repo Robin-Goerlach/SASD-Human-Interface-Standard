@@ -54,6 +54,8 @@ No blanket redesign obligation or binding new standard. Identified weaknesses ca
 
 **SHIS-T04 documentary candidate (2026-12-27):** [Interaction profiles](standard/PROFILES.md) elaborate all 14 candidates for Desktop/Web, bound CLI/TUI transfer probes and keep touch, speech and AI exploratory. [Governance](standard/GOVERNANCE.md) separates roles, exceptions, transition, approval and adoption, and SHIS depth from SQG timing. The [critical review](decisions/SHIS-T04-REVIEW-2026-12-27.md) records ten tensions, twelve paper cases and pinned neighboring sources. No normative adoption, product change, gate closure or release; PIMS unchanged, owner decisions and actual validation open.
 
+**SHIS-T04 integration (2026-12-27):** [PR #25](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/25) merged with full ancestry; [merge and branch review](decisions/SHIS-T04-MERGE-REVIEW-2026-12-27.md) confirms exact tree, 153/153 non-browser checks and preservation. Documentary only; actual validation and approval open, PIMS unchanged.
+
 ## Documentation and research
 
 Every active document has a complete English and German version. Both are maintained with the same IDs and status information.

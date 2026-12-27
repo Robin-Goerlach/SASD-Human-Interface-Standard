@@ -1,5 +1,9 @@
 # Changelog
 
+## Integration — SHIS-T04 (2026-12-27)
+
+- [Merge and branch review](decisions/SHIS-T04-MERGE-REVIEW-2026-12-27.md): #25 merged with ancestry; 153/153 non-browser checks, 28 syntax checks, exact 172-path tree. Four old branches and T04 branch eligible, no deletion. No product authorization or normative adoption; PIMS unchanged.
+
 ## Candidate — SHIS-T04 profiles and governance (2026-12-27)
 
 - [Profiles](standard/PROFILES.md), [governance](standard/GOVERNANCE.md) and [critical review](decisions/SHIS-T04-REVIEW-2026-12-27.md): 14 candidates elaborated for each Desktop/Web; four CLI/TUI transfer probes, three exploratory modalities, responsibilities, exception/transition workflow, language proposal and a single record across existing decision points. Ten critical tensions, twelve paper cases. SQG draft and neighbors reviewed read-only. PIMS unchanged; no D-34, normative adoption, product/release decision or G10-04 closure.
