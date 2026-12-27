@@ -56,6 +56,8 @@ Keine allgemeine Umbaupflicht und kein verbindlicher neuer Standard. Erkannte Sc
 
 **SHIS-T04-Integration (27.12.2026):** [PR #25](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/25) mit vollständiger Historie gemergt; [Abschluss- und Branchprüfung](decisions/SHIS-T04-MERGE-REVIEW-2026-12-27.de.md) bestätigt exakten Baum, 153/153 browserunabhängige Prüfungen und Bestandserhalt. Nur Dokumentation; tatsächliche Validierung und Genehmigung offen, PIMS unverändert.
 
+**Vorgeschlagene praktische Validierung (27.12.2026):** [Strategie](research/PRACTICAL-VALIDATION-STRATEGY.de.md): vorhandenen Browser-Durchlauf wiederherstellen, RM-02 manuell prüfen, dann einen begrenzten echten Workbench-Ablauf (nicht PIMS); Teilnehmendenvergleich nur separat genehmigt. Alle Etappen OPEN / NOT RUN, keine neue Anforderung oder Gate.
+
 ## Dokumentation und Forschung
 
 Jedes aktive Dokument liegt vollständig auf Englisch und Deutsch vor. Beide Fassungen werden mit denselben Kennungen und Statusinformationen gepflegt.

@@ -56,6 +56,8 @@ No blanket redesign obligation or binding new standard. Identified weaknesses ca
 
 **SHIS-T04 integration (2026-12-27):** [PR #25](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/25) merged with full ancestry; [merge and branch review](decisions/SHIS-T04-MERGE-REVIEW-2026-12-27.md) confirms exact tree, 153/153 non-browser checks and preservation. Documentary only; actual validation and approval open, PIMS unchanged.
 
+**Proposed practical validation (2026-12-27):** [Strategy](research/PRACTICAL-VALIDATION-STRATEGY.md): restore the existing browser rehearsal, manually review RM-02, then one bounded actual Workbench workflow (not PIMS); participant comparison only if separately approved. All slots OPEN / NOT RUN, no new requirement or gate.
+
 ## Documentation and research
 
 Every active document has a complete English and German version. Both are maintained with the same IDs and status information.
