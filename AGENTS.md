@@ -24,3 +24,5 @@ These are repository working instructions for documentation and research assista
 ## Iteration and reporting
 
 Select one tractable question; use the review or experiment templates where appropriate; document the result and remaining uncertainties. Next proposal: resolve the integrated PIMS transfer review’s open dispositions and proportionality questions before separately authorized product remediation; review standard candidates against bounded evidence and profiles. End with completed work, checks and limitations, open decisions and the next individual task. No artificial deadlines or mandatory research infrastructure.
+
+**T03 status (2026-12-27):** [proposed disposition and checklist refinement](decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.md) completed as documentary candidate; do not infer product authorization or G10-04 closure. The next product action requires explicit owner scope; T04 profile, ownership and SQG coordination is separate and does not change PIMS.

@@ -1,5 +1,9 @@
 # Changelog
 
+## Candidate — SHIS-T03 bounded PIMS disposition and transfer review (2026-12-27)
+
+- [Decision proposal](decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.md): PIMS main unchanged; separate reproduced negative findings F-01/F-02, characterized ambiguity F-03, source risks F-04/F-05/CR-14; refine precedence and propose bounded stages and eight closure observations. [Checklist refinement](templates/PRODUCT-TRANSFER-CHECKLIST.md) splits TR-01–TR-15 with proportional A/B/C evidence. Five old branches verified as having no unique commits; none deleted. No new PIMS run/change, approval, G10-04 closure, normative requirement or release.
+
 ## Integration — SHIS-T02 merge and goal alignment (2026-12-27)
 
 - [Merge review and goal alignment](decisions/SHIS-T02-MERGE-REVIEW-2026-12-27.md): PR #22 merged after a second critical review. The exact 153-file tree was verified, all original tasks and Foundation content were preserved, and 131/131 named local non-browser checks passed. The project remains aligned with its original goals; all 14 candidates remain non-normative. No product change, release or requirement approval.

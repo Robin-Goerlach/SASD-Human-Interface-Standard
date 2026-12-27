@@ -32,3 +32,5 @@ Next individual step: owner authorizes targeted PIMS corrections and regression 
 
 
 **Critical second review:** [review and proposed dispositions](../decisions/PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.md) qualifies the initial conclusions, corrects the actual PIMS revision reference, and links the corrected product report. Historic evidence and original counts retained; no new product test or remediation.
+
+**SHIS-T03 disposition (2026-12-27, proposal):** [Bounded review and proposed stages](../decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.md) refine the interpretation and checklist; retain every original evidence result. PIMS unchanged; later product authorization and actual corrected/native evidence remain open.

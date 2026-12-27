@@ -47,3 +47,5 @@ No additional redesign or shared component. Priority: F-01/F-04 identity/dispatc
 
 
 **Documentation verification:** 119/119 local non-browser model/structure checks passed; all 64 PIMS blob references in both review snapshots checked for 40-character commit IDs, paths in the main/diagnostic/corrected trees reviewed here exist. No browser or PIMS diagnostic suite rerun.
+
+**SHIS-T03 follow-up (2026-12-27):** [Bounded disposition and transfer review](SHIS-T03-PIMS-DISPOSITION-2026-12-27.md) carries forward the historic evidence, refines the proposed hierarchy and specifies stages and acceptance observations without authorizing PIMS changes. G10-04 and actual corrected/native evidence remain open.

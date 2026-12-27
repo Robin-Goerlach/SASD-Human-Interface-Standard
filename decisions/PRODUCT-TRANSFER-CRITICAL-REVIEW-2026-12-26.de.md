@@ -47,3 +47,5 @@ Kein zusätzlicher Umbau oder gemeinsame Komponente. Reihenfolge: F-01/F-04 Iden
 
 
 **Dokumentationsprüfung:** 119/119 Nicht-Browser-Modell-/Strukturprüfungen lokal bestanden; alle 64 PIMS-Blob-Referenzen in den beiden Prüfbeständen auf 40-stellige Commit-IDs geprüft, Pfade der hier überprüften Main-/Diagnose-/Korrekturbäume vorhanden. Keine erneute Browser- oder PIMS-Diagnosesuite.
+
+**SHIS-T03-Folgeprüfung (27.12.2026):** [Begrenzte Befundbehandlung und Transferprüfung](SHIS-T03-PIMS-DISPOSITION-2026-12-27.de.md) führt historische Evidenz fort, präzisiert vorgeschlagene Hierarchie und beschreibt Stufen und Abnahmebeobachtungen ohne Produktautorisierung. G10-04 und tatsächliche korrigierte/native Evidenz bleiben offen.
