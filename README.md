@@ -50,6 +50,8 @@ No blanket redesign obligation or binding new standard. Identified weaknesses ca
 
 **SHIS-T03 documentary candidate (2026-12-27):** The [general priority and trade-off proposal](standard/PRIORITY-AND-TRADEOFFS.md) and [critical refinement](decisions/SHIS-TRANSFER-REFINEMENT-2026-12-27.md) are reconciled with the [bounded PIMS disposition and transfer review](decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.md). Separate reproduced defects from source-only risks and characterized ambiguity; propose staged closure observations. The [revised transfer checklist](templates/PRODUCT-TRANSFER-CHECKLIST.md) splits compound evidence without adding a mandatory gate. PIMS remains unchanged; product authorization, actual corrected/native evidence and G10-04 remain open.
 
+**SHIS-T03 integration (2026-12-27):** [PR #24](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/24) was merged with full ancestry; [PR #23](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/23) was automatically closed as merged. The [bilingual critical merge review](decisions/SHIS-T03-MERGE-REVIEW-2026-12-27.md) verifies the exact merged tree and preservation; 144/144 named non-browser checks passed. Documentary integration only; no PIMS change, normative adoption, gate closure or release.
+
 ## Documentation and research
 
 Every active document has a complete English and German version. Both are maintained with the same IDs and status information.

@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## Integration — SHIS-T03-Konsolidierung (27.12.2026)
+
+- [Kritische Merge- und Bestandserhaltprüfung](decisions/SHIS-T03-MERGE-REVIEW-2026-12-27.de.md): PR #24 unter Erhalt der gesamten Historie gemergt; PR #23 automatisch als gemergt gekennzeichnet. Exakter geprüfter Baum mit 163 Pfaden erhalten, 144/144 benannte browserunabhängige Prüfungen und 27 Syntaxprüfungen bestanden, keine Pfade entfernt. PIMS unverändert; Produktvalidierung, normative Entscheidungen und Release bleiben offen.
+
 ## Kandidat — SHIS-T03 begrenzte PIMS-Befundbehandlung und Transferprüfung (27.12.2026)
 
 - [Konsolidierter Entscheidungsvorschlag](decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.de.md): PIMS-main unverändert; reproduzierte negative F-01/F-02, charakterisierte Mehrdeutigkeit F-03 und Quellcoderisiken F-04/F-05/CR-14 getrennt; begrenzte Stufen und acht Abschlussbeobachtungen vorgeschlagen. Allgemeiner [Vorrang- und Konfliktvorschlag](standard/PRIORITY-AND-TRADEOFFS.de.md), [Abgleich aller 14 Kritikpunkte und Papierfälle](decisions/SHIS-TRANSFER-REFINEMENT-2026-12-27.de.md) aus PR #23 erhalten; [Prüflistenpräzisierung](templates/PRODUCT-TRANSFER-CHECKLIST.de.md) trennt TR-01–TR-15 in 45 auswählbare Teilprüfungen mit verhältnismäßiger A/B/C-Evidenz. Fünf alte Branches ohne eigene Commits nachgewiesen; keiner gelöscht. Kein neuer PIMS-Lauf/Änderung, keine Genehmigung, G10-04-Schließung, normative Anforderung oder Release.

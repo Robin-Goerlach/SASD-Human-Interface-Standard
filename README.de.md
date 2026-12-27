@@ -50,6 +50,8 @@ Keine allgemeine Umbaupflicht und kein verbindlicher neuer Standard. Erkannte Sc
 
 **SHIS-T03-Dokumentationskandidat (27.12.2026):** Der [allgemeine Vorrang- und Konfliktvorschlag](standard/PRIORITY-AND-TRADEOFFS.de.md) und die [kritische Präzisierung](decisions/SHIS-TRANSFER-REFINEMENT-2026-12-27.de.md) werden mit der [begrenzten PIMS-Befundbehandlung und Transferprüfung](decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.de.md) zusammengeführt. Reproduzierte Fehler, reine Quellcoderisiken und charakterisierte Mehrdeutigkeit trennen; gestufte Abschlussbeobachtungen vorschlagen. Die [präzisierte Transferprüfliste](templates/PRODUCT-TRANSFER-CHECKLIST.de.md) trennt zusammengesetzte Evidenz ohne zusätzliches Pflichtgate. PIMS bleibt unverändert; Produktautorisierung, tatsächliche korrigierte/native Evidenz und G10-04 bleiben offen.
 
+**SHIS-T03-Integration (27.12.2026):** [PR #24](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/24) wurde unter Erhalt der gesamten Historie gemergt; [PR #23](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/23) wurde automatisch als gemergt geschlossen. Der [zweisprachige kritische Merge-Prüfnachweis](decisions/SHIS-T03-MERGE-REVIEW-2026-12-27.de.md) bestätigt den exakten gemergten Baum und den Bestandserhalt; 144/144 benannte browserunabhängige Prüfungen bestanden. Nur Dokumentationsintegration; keine PIMS-Änderung, normative Übernahme, Gate-Schließung oder Release.
+
 ## Dokumentation und Forschung
 
 Jedes aktive Dokument liegt vollständig auf Englisch und Deutsch vor. Beide Fassungen werden mit denselben Kennungen und Statusinformationen gepflegt.

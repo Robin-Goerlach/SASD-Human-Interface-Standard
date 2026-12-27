@@ -1,5 +1,9 @@
 # Changelog
 
+## Integration — SHIS-T03 consolidation (2026-12-27)
+
+- [Critical merge and preservation review](decisions/SHIS-T03-MERGE-REVIEW-2026-12-27.md): PR #24 merged with full ancestry; PR #23 automatically marked merged. Exact reviewed 163-path tree retained, 144/144 named non-browser checks and 27 syntax checks passed, no paths removed. PIMS unchanged; product validation, normative decisions and release remain open.
+
 ## Candidate — SHIS-T03 bounded PIMS disposition and transfer review (2026-12-27)
 
 - [Consolidated decision proposal](decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.md): PIMS main unchanged; separate reproduced negative findings F-01/F-02, characterized ambiguity F-03, source risks F-04/F-05/CR-14; propose bounded stages and eight closure observations. Preserve the general [priority and trade-off proposal](standard/PRIORITY-AND-TRADEOFFS.md), [all 14 concern reconciliation and paper cases](decisions/SHIS-TRANSFER-REFINEMENT-2026-12-27.md) from PR #23; [checklist refinement](templates/PRODUCT-TRANSFER-CHECKLIST.md) splits TR-01–TR-15 into 45 selectable subchecks with proportional A/B/C evidence. Five old branches verified as having no unique commits; none deleted. No new PIMS run/change, approval, G10-04 closure, normative requirement or release.
