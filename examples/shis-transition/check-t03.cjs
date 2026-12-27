@@ -44,15 +44,12 @@ test("T03-04: pinned SHIS/PIMS references and open PIMS PRs remain visible", () 
   }
 });
 
-test("T03-05: original TR rows retained and all 15 have three proposed subchecks", () => {
+test("T03-05: all 15 TR IDs and 45 local observations retained in the consolidated checklist", () => {
   for (const c of checklists) {
-    const [base,refine] = c.split(/^## SHIS-T03/m);
-    assert(base && refine);
-    assert.deepEqual(rows(base,/^\| (TR-\d{2}) \|/),seq("TR-",15,2));
-    assert.deepEqual(rows(refine,/^\| (TR-\d{2}) \|/),seq("TR-",15,2));
-    for (const line of refine.split("\n").filter(l=>/^\| TR-\d{2} \|/.test(l)))
-      for (const marker of ["a. ","b. ","c. "]) assert(line.includes(marker),line.slice(0,20)+marker);
-    for (const status of ["PASS","FAIL","OPEN","BLOCKED","NOT RUN","N/A","PARTIAL"]) assert(refine.includes(status),status);
+    assert.deepEqual(rows(c,/^### (TR-\d{2})$/),seq("TR-",15,2));
+    assert.deepEqual(rows(c,/^- \*\*(TR-\d{2}\.[abc]):\*\*/),seq("TR-",15,2).flatMap(id=>["a","b","c"].map(x=>id+"."+x)));
+    assert(c.includes("38f553ca17bdbafca78e2667b989be4877be5242"));
+    for (const status of ["PASS","FAIL","OPEN","BLOCKED","NOT RUN","N/A","PARTIAL"]) assert(c.includes(status),status);
   }
 });
 

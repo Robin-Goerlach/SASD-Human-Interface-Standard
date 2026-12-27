@@ -2,7 +2,7 @@
 
 ## Kandidat — SHIS-T03 begrenzte PIMS-Befundbehandlung und Transferprüfung (27.12.2026)
 
-- [Entscheidungsvorschlag](decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.de.md): PIMS-main unverändert; reproduzierte negative F-01/F-02, charakterisierte Mehrdeutigkeit F-03 und Quellcoderisiken F-04/F-05/CR-14 getrennt; Vorrang präzisiert, begrenzte Stufen und acht Abschlussbeobachtungen vorgeschlagen. [Prüflistenpräzisierung](templates/PRODUCT-TRANSFER-CHECKLIST.de.md) trennt TR-01–TR-15 mit verhältnismäßiger A/B/C-Evidenz. Fünf alte Branches ohne eigene Commits nachgewiesen; keiner gelöscht. Kein neuer PIMS-Lauf/Änderung, keine Genehmigung, G10-04-Schließung, normative Anforderung oder Release.
+- [Konsolidierter Entscheidungsvorschlag](decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.de.md): PIMS-main unverändert; reproduzierte negative F-01/F-02, charakterisierte Mehrdeutigkeit F-03 und Quellcoderisiken F-04/F-05/CR-14 getrennt; begrenzte Stufen und acht Abschlussbeobachtungen vorgeschlagen. Allgemeiner [Vorrang- und Konfliktvorschlag](standard/PRIORITY-AND-TRADEOFFS.de.md), [Abgleich aller 14 Kritikpunkte und Papierfälle](decisions/SHIS-TRANSFER-REFINEMENT-2026-12-27.de.md) aus PR #23 erhalten; [Prüflistenpräzisierung](templates/PRODUCT-TRANSFER-CHECKLIST.de.md) trennt TR-01–TR-15 in 45 auswählbare Teilprüfungen mit verhältnismäßiger A/B/C-Evidenz. Fünf alte Branches ohne eigene Commits nachgewiesen; keiner gelöscht. Kein neuer PIMS-Lauf/Änderung, keine Genehmigung, G10-04-Schließung, normative Anforderung oder Release.
 
 ## Integration — SHIS-T02-Merge und Zieltreue (27.12.2026)
 
