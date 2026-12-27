@@ -4,6 +4,8 @@
 
 **Review snapshot: 2026-12-22.** The product checks below use public repository documentation. They identify candidate review tasks. They supply no evidence that a defect exists or a product change has been approved.
 
+**Current transfer recommendation (2026-12-27):** The [priority order](../standard/PRIORITY-AND-TRADEOFFS.md) and [revised checklist](../templates/PRODUCT-TRANSFER-CHECKLIST.md) refine risk-based selection, separate subchecks and product ownership. Historic proposals below are starting points, not required widgets or redesign. Multiple consumers alone do not prove a shared contract or maintenance benefit.
+
 ## Transfer across tasks and platforms
 
 | Context | Start here | Check before adopting more |

@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## Kandidat — SHIS-T03-Vorbereitung (27.12.2026)
+
+- [Vorrangordnung](standard/PRIORITY-AND-TRADEOFFS.de.md) und [überarbeitete Produkttransfer-Prüfliste](templates/PRODUCT-TRANSFER-CHECKLIST.de.md) mit 45 einzeln auswählbaren Teilkriterien; [kritischer Abgleich](decisions/SHIS-TRANSFER-REFINEMENT-2026-12-27.de.md) mit T02 und CR-01–14. Informative Vorschläge, keine Produktänderung, normative Freigabe oder Gate-Schließung.
+
 ## Integration — SHIS-T02-Merge und Zieltreue (27.12.2026)
 
 - [Mergeprüfung und Zieltreuenachweis](decisions/SHIS-T02-MERGE-REVIEW-2026-12-27.de.md): PR #22 nach erneuter kritischer Prüfung gemergt. Der exakte Baum mit 153 Dateien wurde verifiziert, alle Originalaufgaben und Foundation-Inhalte erhalten und 131/131 benannte lokale Nicht-Browser-Prüfungen bestanden. Das Projekt bleibt an den ursprünglichen Zielen ausgerichtet; alle 14 Kandidaten bleiben nicht normativ. Keine Produktänderung, kein Release und keine Anforderungsfreigabe.

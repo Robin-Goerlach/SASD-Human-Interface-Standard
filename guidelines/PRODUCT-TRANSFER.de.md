@@ -4,6 +4,8 @@
 
 **Prüfstand vom 22.12.2026.** Die Produktprüfung verwendet öffentliche Repository-Dokumentation. Sie benennt mögliche Prüfaufgaben. Ob ein Produktfehler vorliegt oder eine Änderung freigegeben wird, bleibt separat zu klären.
 
+**Aktuelle Transferempfehlung (27.12.2026):** Die [Vorrangordnung](../standard/PRIORITY-AND-TRADEOFFS.de.md) und [überarbeitete Prüfliste](../templates/PRODUCT-TRANSFER-CHECKLIST.de.md) konkretisieren die Auswahl nach Risiko, getrennte Teilkriterien und Produktzuständigkeit. Historische Vorschläge unten sind Ausgangspunkte, keine Pflicht zu Widgets oder Umgestaltung. Mehrere Verbraucher allein belegen keinen gemeinsamen Vertrag oder Wartungsnutzen.
+
 ## Übertragung zwischen Aufgaben und Plattformen
 
 | Kontext | Ausgangspunkt | Vor weiterer Übernahme prüfen |

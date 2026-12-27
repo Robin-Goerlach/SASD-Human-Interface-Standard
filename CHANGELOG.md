@@ -1,5 +1,9 @@
 # Changelog
 
+## Candidate — SHIS-T03 preparation (2026-12-27)
+
+- [Priority order](standard/PRIORITY-AND-TRADEOFFS.md) and [revised product transfer checklist](templates/PRODUCT-TRANSFER-CHECKLIST.md) with 45 individually selectable subchecks; [critical reconciliation](decisions/SHIS-TRANSFER-REFINEMENT-2026-12-27.md) against T02 and CR-01–14. Informative proposals, no product change, normative approval or gate closure.
+
 ## Integration — SHIS-T02 merge and goal alignment (2026-12-27)
 
 - [Merge review and goal alignment](decisions/SHIS-T02-MERGE-REVIEW-2026-12-27.md): PR #22 merged after a second critical review. The exact 153-file tree was verified, all original tasks and Foundation content were preserved, and 131/131 named local non-browser checks passed. The project remains aligned with its original goals; all 14 candidates remain non-normative. No product change, release or requirement approval.

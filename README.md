@@ -48,6 +48,8 @@ No blanket redesign obligation or binding new standard. Identified weaknesses ca
 
 **SHIS-T02 integration (2026-12-27):** [PR #22](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/22) is merged. The [merge review and goal-alignment record](decisions/SHIS-T02-MERGE-REVIEW-2026-12-27.md) confirms that the project remains on course: practical, critical, bilingual and research-driven, with complexity made manageable without reducing legitimate capability. No candidate is approved and no product or release decision follows automatically.
 
+**SHIS-T03 preparation (2026-12-27):** [Priority order](standard/PRIORITY-AND-TRADEOFFS.md) and [revised product transfer checklist](templates/PRODUCT-TRANSFER-CHECKLIST.md) with 45 individually selectable subchecks; [critical reconciliation](decisions/SHIS-TRANSFER-REFINEMENT-2026-12-27.md) against T02 and CR-01–14. Informative proposals, no product change, normative approval or gate closure.
+
 ## Documentation and research
 
 Every active document has a complete English and German version. Both are maintained with the same IDs and status information.

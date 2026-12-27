@@ -48,6 +48,8 @@ Keine allgemeine Umbaupflicht und kein verbindlicher neuer Standard. Erkannte Sc
 
 **SHIS-T02-Integration (27.12.2026):** [PR #22](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/22) ist gemergt. Die [Mergeprüfung und der Zieltreuenachweis](decisions/SHIS-T02-MERGE-REVIEW-2026-12-27.de.md) bestätigen, dass das Projekt auf Kurs bleibt: praktisch, kritisch, zweisprachig und forschungsbasiert, mit dem Ziel, Komplexität beherrschbar zu machen, ohne legitime Leistungsfähigkeit zu reduzieren. Kein Kandidat ist freigegeben; Produkt- oder Releaseentscheidungen folgen nicht automatisch.
 
+**SHIS-T03-Vorbereitung (27.12.2026):** [Vorrangordnung](standard/PRIORITY-AND-TRADEOFFS.de.md) und [überarbeitete Produkttransfer-Prüfliste](templates/PRODUCT-TRANSFER-CHECKLIST.de.md) mit 45 einzeln auswählbaren Teilkriterien; [kritischer Abgleich](decisions/SHIS-TRANSFER-REFINEMENT-2026-12-27.de.md) mit T02 und CR-01–14. Informative Vorschläge, keine Produktänderung, normative Freigabe oder Gate-Schließung.
+
 ## Dokumentation und Forschung
 
 Jedes aktive Dokument liegt vollständig auf Englisch und Deutsch vor. Beide Fassungen werden mit denselben Kennungen und Statusinformationen gepflegt.
