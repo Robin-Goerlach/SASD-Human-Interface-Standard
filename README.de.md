@@ -9,7 +9,7 @@
 
 > **Wir wollen die Komplexität beherrschbar machen, nicht die Leistungsfähigkeit reduzieren.**
 
-Visuelle Mensch-Maschine-Schnittstellen (Desktop und Web) bilden den bisherigen Forschungs- und Gestaltungsschwerpunkt. SHIS erweitert die Zielrichtung auf Mensch-Computer-Interaktion einschließlich CLI, TUI, Touch, Sprache und KI-Interaktionen; nichtvisuelle Profile sind noch nicht ausgearbeitet oder validiert. Wir wollen leistungsfähige Software für Menschen schnell erlernbar, sicher beherrschbar und langfristig effizient nutzbar machen, ohne erfahrene Anwender auszubremsen. Im Mittelpunkt stehen Softwareergonomie und Usability, nicht Corporate Identity, visuelle Modetrends oder allein die Minimierung von Klicks und Mauswegen.
+Visuelle Mensch-Maschine-Schnittstellen (Desktop und Web) bilden den bisherigen Forschungs- und Gestaltungsschwerpunkt. SHIS erweitert die Zielrichtung auf Mensch-Computer-Interaktion einschließlich CLI, TUI, Touch, Sprache und KI-Interaktionen; CLI/TUI sind begrenzte Transferkandidaten; Touch, Sprache und KI bleiben explorativ; die Profile sind nicht genehmigt oder tatsächlich validiert. Wir wollen leistungsfähige Software für Menschen schnell erlernbar, sicher beherrschbar und langfristig effizient nutzbar machen, ohne erfahrene Anwender auszubremsen. Im Mittelpunkt stehen Softwareergonomie und Usability, nicht Corporate Identity, visuelle Modetrends oder allein die Minimierung von Klicks und Mauswegen.
 
 SHIS ist ein eigenständiges, iterativ entwickeltes Standardprojekt. Die philosophische Grundlage bleibt informativ; der Name begründet keine verbindliche Anforderung. Erst ausdrücklich freigegebene, versionierte Anforderungen mit Geltungsbereich, Nachweisen und Übergangsregeln werden normativ. Gezielte Verbesserungen in Entwicklungszyklen sind erwünscht. Generelle Umbaupflichten und unnötige Forschungsinfrastruktur werden vermieden. Wissenschaftliche Literatur, etablierte Normen, praktische Beobachtungen und kleine reproduzierbare Experimente ergänzen einander.
 
@@ -52,6 +52,8 @@ Keine allgemeine Umbaupflicht und kein verbindlicher neuer Standard. Erkannte Sc
 
 **SHIS-T03-Integration (27.12.2026):** [PR #24](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/24) wurde unter Erhalt der gesamten Historie gemergt; [PR #23](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/23) wurde automatisch als gemergt geschlossen. Der [zweisprachige kritische Merge-Prüfnachweis](decisions/SHIS-T03-MERGE-REVIEW-2026-12-27.de.md) bestätigt den exakten gemergten Baum und den Bestandserhalt; 144/144 benannte browserunabhängige Prüfungen bestanden. Nur Dokumentationsintegration; keine PIMS-Änderung, normative Übernahme, Gate-Schließung oder Release.
 
+**SHIS-T04-Dokumentationskandidat (27.12.2026):** [Interaktionsprofile](standard/PROFILES.de.md) konkretisieren alle 14 Kandidaten für Desktop/Web, begrenzen CLI-/TUI-Transferprüfvorhaben und halten Touch, Sprache und KI explorativ. [Governance](standard/GOVERNANCE.de.md) trennt Rollen, Ausnahmen, Übergang, Genehmigung und Übernahme sowie SHIS-Tiefe von SQG-Zeitpunkt. Die [kritische Prüfung](decisions/SHIS-T04-REVIEW-2026-12-27.de.md) dokumentiert zehn Spannungen, zwölf Papierfälle und revisionsgebundene Nachbarquellen. Keine normative Übernahme, Produktänderung, Gate-Schließung oder Release; PIMS unverändert, Inhaberentscheidungen und tatsächliche Validierung offen.
+
 ## Dokumentation und Forschung
 
 Jedes aktive Dokument liegt vollständig auf Englisch und Deutsch vor. Beide Fassungen werden mit denselben Kennungen und Statusinformationen gepflegt.
@@ -60,6 +62,7 @@ Jedes aktive Dokument liegt vollständig auf Englisch und Deutsch vor. Beide Fas
 |---|---|---|
 | Standardrahmen | [Framework](STANDARD.md) | [Rahmen](STANDARD.de.md) |
 | Anforderungskandidaten | [Requirements](standard/REQUIREMENTS.md) | [Anforderungen](standard/REQUIREMENTS.de.md) |
+| SHIS-T04 Profile und Governance | [Profile](standard/PROFILES.md) · [Governance](standard/GOVERNANCE.md) | [Profile](standard/PROFILES.de.md) · [Governance](standard/GOVERNANCE.de.md) |
 | SHIS-Übergang | [Decision](decisions/SHIS-TRANSITION-2026-12-26.md) | [Entscheidung](decisions/SHIS-TRANSITION-2026-12-26.de.md) |
 | Philosophie | [Foundation](PHILOSOPHY.md) | [Foundation](PHILOSOPHY.de.md) |
 | Entwicklungsplanung | [Roadmap](ROADMAP.md) | [Roadmap](ROADMAP.de.md) |

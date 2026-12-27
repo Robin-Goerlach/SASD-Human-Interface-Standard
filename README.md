@@ -9,7 +9,7 @@
 
 > **We aim to make complexity manageable, not to reduce capability.**
 
-Visual human–computer interfaces (desktop and web) are the established research and design focus. SHIS broadens the intended scope to human–computer interaction including CLI, TUI, touch, speech and AI interaction; nonvisual profiles are not yet developed or validated. We aim to make capable software quickly learnable, safely manageable and sustainably productive for different people and working conditions, without slowing experienced users down. Software ergonomics and usability are central, not corporate identity, visual trends or merely reducing clicks and mouse travel.
+Visual human–computer interfaces (desktop and web) are the established research and design focus. SHIS broadens the intended scope to human–computer interaction including CLI, TUI, touch, speech and AI interaction; CLI/TUI are bounded transfer candidates; touch, speech and AI remain exploratory; profiles are neither approved nor actually validated. We aim to make capable software quickly learnable, safely manageable and sustainably productive for different people and working conditions, without slowing experienced users down. Software ergonomics and usability are central, not corporate identity, visual trends or merely reducing clicks and mouse travel.
 
 SHIS is an independent, evolving standards project. Its philosophical foundation remains informative; the name creates no binding requirement. Only explicitly approved, versioned requirements with scope, evidence and transition rules become normative. It encourages targeted improvements during product development and deliberately avoids mandatory redesigns or unnecessary research infrastructure. Scientific literature, established standards, practical observations and small reproducible experiments complement one another.
 
@@ -52,6 +52,8 @@ No blanket redesign obligation or binding new standard. Identified weaknesses ca
 
 **SHIS-T03 integration (2026-12-27):** [PR #24](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/24) was merged with full ancestry; [PR #23](https://github.com/Robin-Goerlach/SASD-Human-Interface-Standard/pull/23) was automatically closed as merged. The [bilingual critical merge review](decisions/SHIS-T03-MERGE-REVIEW-2026-12-27.md) verifies the exact merged tree and preservation; 144/144 named non-browser checks passed. Documentary integration only; no PIMS change, normative adoption, gate closure or release.
 
+**SHIS-T04 documentary candidate (2026-12-27):** [Interaction profiles](standard/PROFILES.md) elaborate all 14 candidates for Desktop/Web, bound CLI/TUI transfer probes and keep touch, speech and AI exploratory. [Governance](standard/GOVERNANCE.md) separates roles, exceptions, transition, approval and adoption, and SHIS depth from SQG timing. The [critical review](decisions/SHIS-T04-REVIEW-2026-12-27.md) records ten tensions, twelve paper cases and pinned neighboring sources. No normative adoption, product change, gate closure or release; PIMS unchanged, owner decisions and actual validation open.
+
 ## Documentation and research
 
 Every active document has a complete English and German version. Both are maintained with the same IDs and status information.
@@ -60,6 +62,7 @@ Every active document has a complete English and German version. Both are mainta
 |---|---|---|
 | Standard framework | [Framework](STANDARD.md) | [Rahmen](STANDARD.de.md) |
 | Candidate requirements | [Requirements](standard/REQUIREMENTS.md) | [Anforderungen](standard/REQUIREMENTS.de.md) |
+| SHIS-T04 profiles and governance | [Profiles](standard/PROFILES.md) · [Governance](standard/GOVERNANCE.md) | [Profile](standard/PROFILES.de.md) · [Governance](standard/GOVERNANCE.de.md) |
 | SHIS transition | [Decision](decisions/SHIS-TRANSITION-2026-12-26.md) | [Entscheidung](decisions/SHIS-TRANSITION-2026-12-26.de.md) |
 | Philosophy | [Foundation](PHILOSOPHY.md) | [Foundation](PHILOSOPHY.de.md) |
 | Development planning | [Roadmap](ROADMAP.md) | [Roadmap](ROADMAP.de.md) |

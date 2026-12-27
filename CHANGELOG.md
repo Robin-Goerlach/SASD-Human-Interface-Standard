@@ -1,5 +1,9 @@
 # Changelog
 
+## Candidate — SHIS-T04 profiles and governance (2026-12-27)
+
+- [Profiles](standard/PROFILES.md), [governance](standard/GOVERNANCE.md) and [critical review](decisions/SHIS-T04-REVIEW-2026-12-27.md): 14 candidates elaborated for each Desktop/Web; four CLI/TUI transfer probes, three exploratory modalities, responsibilities, exception/transition workflow, language proposal and a single record across existing decision points. Ten critical tensions, twelve paper cases. SQG draft and neighbors reviewed read-only. PIMS unchanged; no D-34, normative adoption, product/release decision or G10-04 closure.
+
 ## Integration — SHIS-T03 consolidation (2026-12-27)
 
 - [Critical merge and preservation review](decisions/SHIS-T03-MERGE-REVIEW-2026-12-27.md): PR #24 merged with full ancestry; PR #23 automatically marked merged. Exact reviewed 163-path tree retained, 144/144 named non-browser checks and 27 syntax checks passed, no paths removed. PIMS unchanged; product validation, normative decisions and release remain open.

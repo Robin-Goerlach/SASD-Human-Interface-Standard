@@ -164,3 +164,5 @@ Bounded local editor (B); restore with potential loss of intervening work separa
 Next: [product transfer](../guidelines/PRODUCT-TRANSFER.md). Do not relabel historic findings, including the [critical second review](../decisions/PRODUCT-TRANSFER-CRITICAL-REVIEW-2026-12-26.md); append new records with revision.
 
 **SHIS-T03 PIMS application (2026-12-27):** [Bounded disposition and transfer review](../decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.md). No product authorization or normative adoption.
+
+**SHIS-T04 selection aid (2026-12-27):** [Profiles](../standard/PROFILES.md) refine selection of scenarios and actual access paths; [governance](../standard/GOVERNANCE.md) addresses responsibility and later handoff. SHIS review depth A/B/C is independent of proposed SQG gate timing A/B/C; no new mandatory check, normative adoption or product authorization. Existing TR-01–15 and their 45 subchecks unchanged.

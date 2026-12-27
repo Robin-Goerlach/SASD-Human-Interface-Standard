@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## Kandidat — SHIS-T04 Profile und Governance (27.12.2026)
+
+- [Profile](standard/PROFILES.de.md), [Governance](standard/GOVERNANCE.de.md) und [kritische Prüfung](decisions/SHIS-T04-REVIEW-2026-12-27.de.md): 14 Kandidaten je Desktop/Web konkretisiert; vier CLI-/TUI-Transferprüfvorhaben, drei explorative Modalitäten, Zuständigkeiten, Ausnahme-/Übergangsverfahren, Sprachvorschlag und ein Nachweis über bestehende Prüfzeitpunkte. Zehn kritische Spannungen, zwölf Papierfälle. SQG-Entwurf und Nachbarquellen lesend abgeglichen. PIMS unverändert; keine D-34, normative Übernahme, Produkt-/Releaseentscheidung oder G10-04-Schließung.
+
 ## Integration — SHIS-T03-Konsolidierung (27.12.2026)
 
 - [Kritische Merge- und Bestandserhaltprüfung](decisions/SHIS-T03-MERGE-REVIEW-2026-12-27.de.md): PR #24 unter Erhalt der gesamten Historie gemergt; PR #23 automatisch als gemergt gekennzeichnet. Exakter geprüfter Baum mit 163 Pfaden erhalten, 144/144 benannte browserunabhängige Prüfungen und 27 Syntaxprüfungen bestanden, keine Pfade entfernt. PIMS unverändert; Produktvalidierung, normative Entscheidungen und Release bleiben offen.

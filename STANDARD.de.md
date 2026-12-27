@@ -12,9 +12,9 @@ Notwendige funktionale und informationelle Komplexität beherrschbar machen, ohn
 |---|---|---|
 | Philosophie | Warum; [13 SDP-Grundsätze](PHILOSOPHY.de.md), Evidenz und Spannungen | Foundation 0.1 informativ |
 | Standard | Welche beobachtbaren Ergebnisse angestrebt werden; Geltungsbereich, Anforderungen, Anwendbarkeit, Prüfung und Ausnahmen | [Erste Kandidaten](standard/REQUIREMENTS.de.md), nicht verbindlich |
-| Profile | Welche Ergebnisse und Prüfungen zu einer Interaktionsform und einem Kontext passen | Desktop/Web zuerst; weitere Profile offen |
+| Profile | Welche Ergebnisse und Prüfungen zu einer Interaktionsform und einem Kontext passen | [Desktop/Web-Kandidaten, CLI/TUI-Transfer und explorative Profile](standard/PROFILES.de.md); keine genehmigten Profile |
 | Engineering und Forschung | Wie ein Produkt Ergebnisse erreichen kann; Alternativen, Muster, Architektur, synthetische Tests und Studien | Bestehende [Leitlinien](guidelines/SCREEN-DESIGN.de.md), [Muster](guidelines/DESIGN-PATTERNS.de.md), [Architektur](architecture/PRESENTATION-ARCHITECTURE.de.md), [Forschung](research/RESEARCH-AGENDA.de.md) |
-| Governance | Wer eine Revision freigibt, Ausnahmen entscheidet und Anforderungen in die Entwicklung integriert | Vorschlag unten, keine neue Durchsetzung |
+| Governance | Wer eine Revision freigibt, Ausnahmen entscheidet und Anforderungen in die Entwicklung integriert | [T04-Governancevorschlag](standard/GOVERNANCE.de.md), keine neue Durchsetzung |
 
 ### Vorgesehene Profile
 
@@ -56,8 +56,9 @@ SHIS-Pflegeverantwortliche bereiten zweisprachige Revisionen, Rückverweise, Beg
 | SASD-Arbeitsstrang | Verantwortung | Übergabe |
 |---|---|---|
 | SHIS | Interaktionsergebnisse, Grundsätze, Profilumfang, Evidenz, Anforderungskandidaten und Revisionshistorie | Versionierte IDs und überprüfbare Kriterien |
-| [SASD Development Standard](https://github.com/Robin-Goerlach/SASD-Development-Standard) / RDS | Entwicklungsprozess, Architektur-/Testdisziplin, bestehende Approved-Anforderungen | Jetzt informative Verweise; spätere ausdrückliche Übernahmeentscheidung |
-| [SASD Quality Gates](https://github.com/Robin-Goerlach/SASD-Quality-Gates) | Durchsetzungsverfahren, Einstiegs-/Merge-/Release-Nachweise und Ausnahmeverfahren bei Übernahme | Später freigegebene abgegrenzte SHIS-Kriterien nutzen; Doppel-Gates vermeiden; keine aktuelle Freigabe impliziert |
+| [SASD Development Standard (SDS)](https://github.com/Robin-Goerlach/SASD-Development-Standard) | Entwicklungsprozess, Architektur-/Testdisziplin, bestehende Approved-Anforderungen | Jetzt informative Verweise; spätere ausdrückliche Übernahmeentscheidung |
+| [SASD Rapid Development Standard (RDS)](https://github.com/Robin-Goerlach/SASD-Rapid-Development-Standard-RDS-) | Kompakter Entwicklungs- und Lieferprozess; Kandidatenbasis, explizite R0/R1-Pilotübernahme | Bestehende Liefer- und Prüfnachweise erhalten; SHIS-Tiefe ist kein RDS-Profil |
+| [SASD Quality Gates](https://github.com/Robin-Goerlach/SASD-Quality-Gates) | Vorgeschlagener gemeinsamer Entscheidungsnachweis vor Implementierung/Merge/Release; Evidenz- und Ausnahmeverweise, keine aktuelle Durchsetzung | Später freigegebene abgegrenzte SHIS-Kriterien nutzen; Doppel-Gates vermeiden; keine aktuelle Freigabe impliziert |
 | [SASD UI Toolkit](https://github.com/Robin-Goerlach/SASD-UI-Toolkit) | Wiederverwendbare Implementierung und Plattformverträge bei tatsächlichem gemeinsamem Bedarf | Beispiele/Referenzimplementierungen; keine Toolkit-Pflichtabhängigkeit |
 | [SASD PIMS](https://github.com/Robin-Goerlach/SASD-PIMS) / weitere Produkte | Fachumfang, Berechtigungen, Datenintegrität, konkreter Arbeitsablauf, Plattformprüfung und Freigabe | Herangezogene SHIS-Revision, reale Evidenz, Entscheidung und Folgeaufgabe |
 | SASD Ethics Standard | Ethikgovernance bei Integration | Separate Studienfreigaben erhalten; keine automatische Sensor-/Teilnehmerfreigabe |
@@ -68,4 +69,6 @@ Die [Roadmap](ROADMAP.de.md) erhält RM-01–RM-18 und die [74 ursprünglichen o
 
 Die [SHIS-T02-Prüfung](standard/SHIS-T02-REVIEW.de.md) legt die kritische Einzelprüfung aller 14 Kandidaten einschließlich vorgeschlagener I/R/V/G-Einordnung vor. Das I/E-Erstregister bleibt erhalten; keine Änderung normativer Verbindlichkeit. Vor Anforderungsfreigabe offene Entscheidungen und Profil-/Produktevidenz klären.
 
-Der [SHIS-T03-Vorrang- und Konfliktvorschlag](standard/PRIORITY-AND-TRADEOFFS.de.md), die [kritische Präzisierungsbegründung](decisions/SHIS-TRANSFER-REFINEMENT-2026-12-27.de.md) und die [begrenzte PIMS-Befundbehandlung](decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.de.md) präzisieren Vorrang, Produktprüfung und verhältnismäßige Trennung der [Transferprüfliste](templates/PRODUCT-TRANSFER-CHECKLIST.de.md). Sie bereiten Produktkorrektur vor, autorisieren sie aber nicht. PIMS unverändert, tatsächliche korrigierte/native Evidenz und G10-04 offen; T04-/SQG-Integration bleibt separat.
+Der [SHIS-T03-Vorrang- und Konfliktvorschlag](standard/PRIORITY-AND-TRADEOFFS.de.md), die [kritische Präzisierungsbegründung](decisions/SHIS-TRANSFER-REFINEMENT-2026-12-27.de.md) und die [begrenzte PIMS-Befundbehandlung](decisions/SHIS-T03-PIMS-DISPOSITION-2026-12-27.de.md) präzisieren Vorrang, Produktprüfung und verhältnismäßige Trennung der [Transferprüfliste](templates/PRODUCT-TRANSFER-CHECKLIST.de.md). Sie bereiten Produktkorrektur vor, autorisieren sie aber nicht. PIMS unverändert, tatsächliche korrigierte/native Evidenz und G10-04 offen; T04-Profil-/Governancearbeit und spätere SQG-Integration bleiben davon getrennt.
+
+**SHIS-T04-Dokumentationskandidat (27.12.2026):** [Interaktionsprofile](standard/PROFILES.de.md) konkretisieren alle 14 Kandidaten für Desktop/Web, begrenzen CLI-/TUI-Transferprüfvorhaben und halten Touch, Sprache und KI explorativ. [Governance](standard/GOVERNANCE.de.md) trennt Rollen, Ausnahmen, Übergang, Genehmigung und Übernahme sowie SHIS-Tiefe von SQG-Zeitpunkt. Die [kritische Prüfung](decisions/SHIS-T04-REVIEW-2026-12-27.de.md) dokumentiert zehn Spannungen, zwölf Papierfälle und revisionsgebundene Nachbarquellen. Keine normative Übernahme, Produktänderung, Gate-Schließung oder Release; PIMS unverändert, Inhaberentscheidungen und tatsächliche Validierung offen.
